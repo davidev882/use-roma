@@ -3,6 +3,8 @@
 Nova vitrine da **Use Roma** feita em **HTML, CSS e JavaScript puros**: sem framework, sem servidor e sem
 instalação. Abre direto no navegador, inclusive offline.
 
+**Ver online:** https://davidev882.github.io/use-roma/ (GitHub Pages, atualiza a cada push na branch `main`)
+
 > **Modo demonstração:** nenhuma compra, pagamento ou envio é processado. Frete, pedidos e rastreio são
 > fictícios e ficam salvos só no navegador de quem testa. A configuração de pagamento ficou para a etapa final.
 
