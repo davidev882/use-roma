@@ -1,0 +1,76 @@
+<aside aria-label="Atendimento rápido"><a class="wa-float" href="https://wa.me/5531995885039" data-wa-link data-wa-text="Olá! Vim pelo site da Use Roma e quero tirar uma dúvida." target="_blank" rel="noopener" aria-label="Falar com a Use Roma no WhatsApp (abre em nova aba)"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a></aside>
+
+<dialog class="dialog dialog--drawer dialog--left" id="menu-drawer" aria-labelledby="menu-title">
+  <div class="drawer">
+    <div class="dialog__head">
+      <h2 class="dialog__title" id="menu-title" tabindex="-1" data-menu-title>Menu</h2>
+      <button class="icon-btn" type="button" data-dialog-close aria-label="Fechar menu"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="drawer__body">
+      <nav aria-label="Categorias">
+        <ul class="menu-nav" role="list">
+          <li><a class="menu-nav__link" href="catalogo.html" style="--i:0">Ver tudo <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></li>
+          <li><a class="menu-nav__link" href="catalogo.html?categoria=bodies" style="--i:1">Bodies <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></li>
+          <li><a class="menu-nav__link" href="catalogo.html?categoria=batas-e-blusas" style="--i:2">Batas e blusas <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></li>
+          <li><a class="menu-nav__link" href="catalogo.html?categoria=camisas" style="--i:3">Camisas <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></li>
+          <li><a class="menu-nav__link" href="catalogo.html?categoria=calcas" style="--i:4">Calças <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></li>
+        </ul>
+      </nav>
+      <ul class="menu-secondary" role="list">
+        <li><a href="favoritos.html"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg>Favoritos</a></li>
+        <li><a href="conta.html"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg>Minha conta</a></li>
+        <li><a href="rastreio.html"><svg class="icon" aria-hidden="true"><use href="#i-package"/></svg>Rastrear pedido</a></li>
+        <li><a href="politicas.html"><svg class="icon" aria-hidden="true"><use href="#i-receipt"/></svg>Políticas da loja</a></li>
+        <li><a href="contato.html"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Contato</a></li>
+        <li><a href="https://wa.me/5531995885039" data-wa-link target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>WhatsApp <span data-wa-display>(31) 99588-5039</span><span class="u-sr-only"> (abre em nova aba)</span></a></li>
+        <li><a href="https://instagram.com/useroma__" data-ig-link target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg>Instagram <span data-ig-display>@useroma__</span><span class="u-sr-only"> (abre em nova aba)</span></a></li>
+      </ul>
+      <div class="menu-foot" aria-hidden="true">
+        <img src="assets/logo/use-roma-logo-160.webp" width="160" height="160" alt="" loading="lazy" decoding="async">
+        <p>Seu novo look favorito está aqui!</p>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="dialog dialog--search" id="search-dialog" aria-labelledby="search-title">
+  <div class="search-panel">
+    <h2 class="u-sr-only" id="search-title">Buscar na loja</h2>
+    <form class="search-form" role="search" action="catalogo.html" method="get" data-search-form>
+      <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+      <label class="u-sr-only" for="search-input">Buscar peças, cores ou categorias</label>
+      <input class="search-input" id="search-input" name="q" type="search" placeholder="Buscar peças, cores, categorias" autocomplete="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-listbox">
+      <button class="icon-btn" type="button" data-search-clear hidden aria-label="Limpar busca"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      <button class="btn btn--ghost btn--sm" type="button" data-dialog-close>Fechar</button>
+    </form>
+    <div class="search-results">
+      <div class="search-results" data-search-idle></div>
+      <div class="search-results search-results--split" id="search-listbox" role="listbox" aria-label="Sugestões de busca" hidden></div>
+      <div data-search-empty hidden></div>
+      <div class="search-foot" data-search-foot hidden>
+        <a class="link-arrow" href="catalogo.html" data-search-all>Ver todos os resultados <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+        <p class="search-hint hide-sm" aria-hidden="true"><kbd>↑</kbd> <kbd>↓</kbd> navegar · <kbd>Enter</kbd> abrir · <kbd>Esc</kbd> fechar</p>
+      </div>
+    </div>
+    <p class="u-sr-only" role="status" data-search-status></p>
+  </div>
+</dialog>
+
+<dialog class="dialog dialog--drawer" id="cart-drawer" aria-labelledby="cart-title">
+  <div class="drawer">
+    <div class="dialog__head">
+      <h2 class="dialog__title" id="cart-title" tabindex="-1" data-cart-title>Sacola <span data-cart-title-count></span></h2>
+      <button class="icon-btn" type="button" data-dialog-close aria-label="Fechar sacola"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="drawer__body" data-cart-body></div>
+    <div class="drawer__foot" data-cart-foot hidden></div>
+  </div>
+</dialog>
+
+<dialog class="dialog dialog--sheet" id="quick-add" aria-labelledby="quick-add-title">
+  <div class="dialog__head">
+    <h2 class="dialog__title" id="quick-add-title" tabindex="-1">Escolha as opções</h2>
+    <button class="icon-btn" type="button" data-dialog-close aria-label="Fechar"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+  <div class="quick" data-quick-body></div>
+</dialog>

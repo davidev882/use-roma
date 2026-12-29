@@ -1,0 +1,157 @@
+/*!
+ * Use Roma — ajustes por largura (mobile-first)
+ * Pontos de quebra: 400 · 600 · 768 · 1024 · 1280
+ * Testado nas larguras do guia: 360 · 390 · 768 · 1024 · 1440
+ * Obs.: animações de entrada dos diálogos por largura ficam em motion.css
+ * (a camada motion vem depois desta). A camada pages também vem depois:
+ * uma página pode ajustar qualquer componente sem brigar com estas regras.
+ * Vitrines: --item fica no .scroller (herdado pelo trilho).
+ */
+@layer responsive {
+  /* ================================================================ */
+  /* Celulares estreitos (até 399 px)                                 */
+  /* ================================================================ */
+  @media (max-width: 399.98px) {
+    .site-header__bar { gap: var(--s-2); }
+    .site-header__end { gap: 0; }
+    .site-header .icon-btn,
+    .site-header .search-trigger { width: 42px; min-width: 42px; height: 42px; }
+    .site-header__logo { width: 44px; height: 44px; }
+    .site-header.is-scrolled .site-header__logo { width: 40px; height: 40px; }
+    .btn { padding-inline: var(--s-4); }
+    .btn--lg { padding-inline: var(--s-5); }
+  }
+
+  /* ================================================================ */
+  /* Até 599 px: cards em 2 colunas, botão de adicionar só com ícone  */
+  /* ================================================================ */
+  @media (max-width: 599.98px) {
+    .card__add { width: 40px; min-height: 40px; padding: 0; flex: none; }
+    .card__add-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    .card__title { font-size: var(--fs-sm); }
+    .card__price { font-size: var(--fs-sm); }
+  }
+
+  /* ================================================================ */
+  /* 600 px+                                                          */
+  /* ================================================================ */
+  @media (min-width: 600px) {
+    .site-footer__cols { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .quick { grid-template-columns: 140px 1fr; }
+    .cart-line--full { grid-template-columns: 140px 1fr auto; }
+    .scroller { --item: 31%; }
+  }
+
+  /* ================================================================ */
+  /* 768 px+ (tablet)                                                 */
+  /* ================================================================ */
+  @media (min-width: 768px) {
+    .benefits { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-5); }
+
+    /* folha inferior vira painel central */
+    .dialog--sheet {
+      inset: 0;
+      margin: auto;
+      width: min(760px, calc(100vw - 48px));
+      max-height: min(88dvh, 780px);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-md);
+    }
+    .dialog--sheet::before { display: none; }
+    .quick { grid-template-columns: 220px 1fr; gap: var(--s-5); padding: var(--s-5); }
+    .quick__options, .quick__actions { grid-column: 2; }
+
+    .search-results--split { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); align-items: start; }
+
+    .site-footer__top { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: var(--s-7); }
+    .site-footer__bottom { grid-template-columns: 1fr auto; align-items: center; }
+
+    .toasts { left: var(--s-4); translate: none; bottom: calc(var(--s-4) + var(--bottom-offset, 0px)); }
+    .wa-float { right: var(--s-4); bottom: calc(var(--s-4) + var(--bottom-offset, 0px)); }
+  }
+
+  /* ================================================================ */
+  /* 1024 px+ (desktop)                                               */
+  /* ================================================================ */
+  @media (min-width: 1024px) {
+    /* barra de benefícios: todos visíveis, sem rotação */
+    .announce { padding-inline: var(--gutter); }
+    .announce__track { display: flex; justify-content: space-between; gap: var(--s-5); max-width: var(--container); }
+    .announce__item { opacity: 1; transform: none; }
+    .announce__toggle { display: none; }
+
+    .nav-primary { display: block; }
+    .site-header__start { gap: var(--s-4); }
+    .site-header__end { gap: var(--s-2); }
+    .site-header__logo { width: 56px; height: 56px; }
+    .site-header.is-scrolled .site-header__logo { width: 46px; height: 46px; }
+    .search-trigger {
+      padding: 0 var(--s-4) 0 var(--s-3);
+      border: 1px solid var(--line);
+      min-width: 200px;
+      justify-content: flex-start;
+    }
+    .search-trigger:hover { border-color: var(--line-strong); }
+    .search-trigger__label { display: inline; font-size: var(--fs-sm); color: var(--muted); }
+    .search-trigger__kbd {
+      margin-left: auto;
+      padding: 1px 7px;
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius-xs);
+      font-size: 11px;
+      color: var(--muted);
+      font-family: var(--font-text);
+    }
+
+    .section-head { margin-bottom: var(--s-6); }
+    .site-footer__cols { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+    .scroller { --item: 23.5%; }
+    .scroller__track {
+      padding-inline: max(var(--gutter), calc((100vw - var(--container)) / 2 + var(--gutter)));
+      scroll-padding-inline: max(var(--gutter), calc((100vw - var(--container)) / 2 + var(--gutter)));
+    }
+    .scroller__progress { margin-inline: max(var(--gutter), calc((100vw - var(--container)) / 2 + var(--gutter))); }
+
+    .wa-float { width: 56px; height: 56px; }
+  }
+
+  @media (max-width: 1023.98px) {
+    .search-trigger__kbd { display: none; }
+  }
+
+  /* ================================================================ */
+  /* 1280 px+                                                         */
+  /* ================================================================ */
+  @media (min-width: 1280px) {
+    .nav-primary__list { gap: var(--s-5); }
+    .product-grid { row-gap: var(--s-6); }
+  }
+
+  /* ================================================================ */
+  /* Grade de produtos: 2 / 3 / 4 colunas (guia)                      */
+  /* ================================================================ */
+  @media (min-width: 768px) {
+    .product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  @media (min-width: 1200px) {
+    .product-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  }
+
+  /* ================================================================ */
+  /* Ponteiro grosso (toque): alvos maiores                           */
+  /* ================================================================ */
+  @media (pointer: coarse) {
+    .breadcrumbs a { padding-block: 10px; }
+    .site-footer__list a { padding-block: 8px; }
+  }
+
+  /* ================================================================ */
+  /* Impressão (pedido, rastreio)                                     */
+  /* ================================================================ */
+  @media print {
+    .announce, .site-header, .site-footer, .wa-float, .toasts, .intro, .skip-link { display: none !important; }
+    body { background: #fff; }
+    a { text-decoration: none; }
+  }
+}

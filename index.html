@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<!-- @partial:head -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fbf9f5">
+<meta name="color-scheme" content="light">
+<!-- Loja de demonstração: remova o noindex quando a versão real for publicada -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="assets/icons/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<script>
+  /* Antes de pintar: marca JS ativo e pula a entrada se já vista nesta sessão
+     ou se o visitante pediu menos movimento. */
+  (function (d) {
+    var c = d.documentElement.classList;
+    c.add('js');
+    try { if (sessionStorage.getItem('ur:intro')) c.add('intro-seen'); } catch (e) { c.add('no-intro'); }
+    try { if (matchMedia('(prefers-reduced-motion: reduce)').matches) c.add('no-intro'); } catch (e) {}
+  })(document);
+</script>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/motion.css">
+<!-- /@partial:head -->
+<title>Use Roma — Seu novo look favorito está aqui</title>
+<meta name="description" content="Use Roma: bodies, batas, blusas, camisas e calças com estilo autêntico e versátil. Escolha cor e tamanho, calcule o frete pelo CEP e fale com a loja pelo WhatsApp.">
+<link rel="stylesheet" href="css/pages/home.css">
+<!-- @partial:scripts -->
+<script src="js/config.js" defer></script>
+<script src="js/products.js" defer></script>
+<script src="js/core.js" defer></script>
+<script src="js/storage.js" defer></script>
+<script src="js/services.js" defer></script>
+<script src="js/cart.js" defer></script>
+<script src="js/favorites.js" defer></script>
+<script src="js/ui.js" defer></script>
+<script src="js/motion.js" defer></script>
+<!-- /@partial:scripts -->
+<script src="js/home.js" defer></script>
+</head>
+<body data-page="home">
+<!-- @partial:sprite -->
+<svg xmlns="http://www.w3.org/2000/svg" hidden aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden">
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.75"/><path d="M4.75 20c.9-3.6 3.8-5.5 7.25-5.5s6.35 1.9 7.25 5.5"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.25-4.4-7.25-10A4.25 4.25 0 0 1 12 7.2 4.25 4.25 0 0 1 19.25 10c0 5.6-7.25 10-7.25 10z"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5.5 8.5h13l-1 11.25a1 1 0 0 1-1 .9H7.5a1 1 0 0 1-1-.9z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></symbol>
+  <symbol id="i-bag-plus" viewBox="0 0 24 24"><path d="M5.5 8.5h13l-1 11.25a1 1 0 0 1-1 .9H7.5a1 1 0 0 1-1-.9z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5M12 12v5M9.5 14.5h5"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></symbol>
+  <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+  <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M3.5 6.5h10v9h-10zM13.5 9.5h3.6l3.4 3.4v2.6h-7"/><circle cx="7.25" cy="17" r="1.75"/><circle cx="16.75" cy="17" r="1.75"/></symbol>
+  <symbol id="i-pix" viewBox="0 0 24 24"><path d="M12 3l9 9-9 9-9-9z"/><path d="M12 8l4 4-4 4-4-4z"/></symbol>
+  <symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h3"/></symbol>
+  <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M12 3.75a8.25 8.25 0 0 0-7.1 12.45L3.75 20.25l4.15-1.1A8.25 8.25 0 1 0 12 3.75z"/><path fill="currentColor" stroke="none" d="M9.1 8.6c.2-.4.5-.4.7-.4h.5c.2 0 .4.1.5.4l.6 1.5c.1.2 0 .5-.1.6l-.5.6c.6 1.1 1.5 2 2.6 2.6l.6-.5c.2-.2.4-.2.6-.1l1.5.6c.3.1.4.3.4.5v.5c0 .3-.1.6-.4.7-.5.3-1.1.5-1.7.4-2.6-.4-4.9-2.7-5.3-5.3-.1-.6.1-1.2.4-1.7z"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.75v.5"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4l9 15.5H3z"/><path d="M12 10v4.5M12 17v.5"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4.5 7h15M10 4h4M6.5 7l.8 12a1.5 1.5 0 0 0 1.5 1.4h6.4a1.5 1.5 0 0 0 1.5-1.4l.8-12M10 11v6M14 11v6"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10-6.5z"/></symbol>
+  <symbol id="i-ruler" viewBox="0 0 24 24"><path d="M3.5 15.5l12-12 5 5-12 12z"/><path d="M7 12l2 2M9.5 9.5l1.5 1.5M12 7l2 2"/></symbol>
+  <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8.5v5M8.5 11h5"/></symbol>
+  <symbol id="i-filter" viewBox="0 0 24 24"><path d="M4 6h16M7 12h10M10 18h4"/></symbol>
+  <symbol id="i-sort" viewBox="0 0 24 24"><path d="M8 5v14M5 16l3 3 3-3M16 19V5M13 8l3-3 3 3"/></symbol>
+  <symbol id="i-package" viewBox="0 0 24 24"><path d="M12 3.5l8 4v9l-8 4-8-4v-9z"/><path d="M4 7.5l8 4 8-4M12 11.5v9"/></symbol>
+  <symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M12 21s6.5-6 6.5-11a6.5 6.5 0 1 0-13 0c0 5 6.5 11 6.5 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="M4 7l8 6 8-6"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="4" y="5.5" width="16" height="14.5" rx="2"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3M19.5 4.5v4h-4"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3.5 12.2V4.5a1 1 0 0 1 1-1h7.7l8.3 8.3-8.7 8.7z"/><circle cx="8" cy="8" r="1.5"/></symbol>
+  <symbol id="i-receipt" viewBox="0 0 24 24"><path d="M6 3.5h12v17l-2-1.3-2 1.3-2-1.3-2 1.3-2-1.3-2 1.3z"/><path d="M9 8h6M9 12h6M9 16h3"/></symbol>
+  <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3.5l1.8 5.2 5.2 1.8-5.2 1.8L12 17.5l-1.8-5.2L5 10.5l5.2-1.8z"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 3.5v11M8 7.5l4-4 4 4M5 13v6a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 19v-6"/></symbol>
+  <symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 8h13l-3-3M20 16H7l3 3"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3.5l7 2.5v5.5c0 4.5-3 7.7-7 9-4-1.3-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4.5h5.5V10M19.5 4.5L11 13M17 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-10A1.5 1.5 0 0 1 4 18.5v-10A1.5 1.5 0 0 1 5.5 7H10"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11" height="11" rx="2"/><path d="M15.5 8.5V6a1.5 1.5 0 0 0-1.5-1.5H6A1.5 1.5 0 0 0 4.5 6v8A1.5 1.5 0 0 0 6 15.5h2.5"/></symbol>
+  <symbol id="i-hanger" viewBox="0 0 24 24"><path d="M12 7.5a2 2 0 1 1 2-2M12 7.5v1.8L3.5 15.6a1 1 0 0 0 .6 1.9h15.8a1 1 0 0 0 .6-1.9L12 9.3"/></symbol>
+  <symbol id="i-edit" viewBox="0 0 24 24"><path d="M4.5 19.5l1-4L15.8 5.2a1.8 1.8 0 0 1 2.5 0l.5.5a1.8 1.8 0 0 1 0 2.5L8.5 18.5z"/><path d="M13.5 7.5l3 3"/></symbol>
+  <symbol id="i-logout" viewBox="0 0 24 24"><path d="M14 4.5H6.5A1.5 1.5 0 0 0 5 6v12a1.5 1.5 0 0 0 1.5 1.5H14M10 12h10M16.5 8.5L20 12l-3.5 3.5"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+</svg>
+<!-- /@partial:sprite -->
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- Entrada "moeda Roma": só na home, 1ª visita da sessão, pulável (motion.css + motion.js) -->
+<div class="intro" id="intro">
+  <div class="intro__bg"></div>
+  <div class="intro__stage" aria-hidden="true">
+    <div class="intro__coin">
+      <div class="intro__edge"><i style="--z:1"></i><i style="--z:2"></i><i style="--z:3"></i><i style="--z:4"></i><i style="--z:5"></i><i style="--z:6"></i><i style="--z:7"></i><i style="--z:8"></i><i style="--z:9"></i><i style="--z:10"></i><i style="--z:11"></i><i style="--z:12"></i></div>
+      <img class="intro__face intro__face--back" src="assets/logo/use-roma-logo-640.webp" alt="" width="640" height="640" decoding="async">
+      <img class="intro__face intro__face--front" src="assets/logo/use-roma-logo-1024.webp" alt="" width="1024" height="1024" decoding="async" fetchpriority="high">
+      <span class="intro__shine"></span>
+    </div>
+    <span class="intro__ring"></span>
+    <span class="intro__shadow"></span>
+  </div>
+  <button class="intro__skip" type="button">Pular</button>
+</div>
+
+<!-- @partial:announce -->
+<div class="announce" role="region" aria-label="Vantagens da loja">
+  <ul class="announce__track" role="list">
+    <li class="announce__item is-active"><svg class="icon" aria-hidden="true"><use href="#i-pix"/></svg>Pix e cartão de crédito</li>
+    <li class="announce__item"><svg class="icon" aria-hidden="true"><use href="#i-card"/></svg>Parcelamento no cartão</li>
+    <li class="announce__item"><svg class="icon" aria-hidden="true"><use href="#i-truck"/></svg>Frete calculado pelo CEP</li>
+    <li class="announce__item"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Atendimento pelo WhatsApp</li>
+  </ul>
+  <button class="announce__toggle" type="button" aria-pressed="false" aria-label="Pausar avisos"><svg class="icon" aria-hidden="true"><use href="#i-pause"/></svg></button>
+</div>
+<!-- /@partial:announce -->
+<!-- @partial:header -->
+<header class="site-header">
+  <div class="container site-header__bar">
+    <div class="site-header__start">
+      <button class="icon-btn hide-lg" type="button" data-menu-open aria-haspopup="dialog" aria-controls="menu-drawer" aria-label="Abrir menu"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button>
+      <nav class="nav-primary" aria-label="Principal">
+        <ul class="nav-primary__list" role="list">
+          <li><a class="nav-primary__link" href="catalogo.html">Coleção</a></li>
+          <li><a class="nav-primary__link" href="catalogo.html?categoria=bodies">Bodies</a></li>
+          <li><a class="nav-primary__link" href="catalogo.html?categoria=batas-e-blusas">Batas e blusas</a></li>
+          <li><a class="nav-primary__link" href="catalogo.html?categoria=camisas">Camisas</a></li>
+          <li><a class="nav-primary__link" href="catalogo.html?categoria=calcas">Calças</a></li>
+        </ul>
+      </nav>
+    </div>
+    <a class="site-header__logo" href="index.html">
+      <img src="assets/logo/use-roma-logo-160.webp" srcset="assets/logo/use-roma-logo-160.webp 160w, assets/logo/use-roma-logo-320.webp 320w" sizes="56px" width="160" height="160" alt="Use Roma — página inicial" decoding="async">
+    </a>
+    <div class="site-header__end">
+      <button class="search-trigger" type="button" data-search-open aria-haspopup="dialog" aria-controls="search-dialog" aria-label="Buscar peças">
+        <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+        <span class="search-trigger__label">Buscar peças</span>
+        <kbd class="search-trigger__kbd" aria-hidden="true">/</kbd>
+      </button>
+      <a class="icon-btn hide-sm" href="conta.html" aria-label="Minha conta"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg></a>
+      <a class="icon-btn" href="favoritos.html" data-fav-link aria-label="Favoritos"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg><span class="badge-count" data-fav-count hidden>0</span></a>
+      <button class="icon-btn" type="button" data-cart-open data-cart-label aria-haspopup="dialog" aria-controls="cart-drawer" aria-label="Sacola"><svg class="icon" aria-hidden="true"><use href="#i-bag"/></svg><span class="badge-count" data-cart-count hidden>0</span></button>
+    </div>
+  </div>
+</header>
+<!-- /@partial:header -->
+
+<main id="conteudo" tabindex="-1">
+
+  <!-- ============================================================ -->
+  <!-- Hero editorial                                               -->
+  <!-- ============================================================ -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero__stage">
+      <figure class="hero__photo hero__photo--a" style="--d:0ms">
+        <div class="hero__parallax" data-parallax="0.06">
+          <!-- @picture editorial-01 sizes="(min-width: 900px) 50vw, 100vw" loading="eager" fetchpriority="high" fallback="1280" -->
+          <picture class="media" style="--ph:#a28d6b;--lqip:url('data:image/webp;base64,UklGRiABAABXRUJQVlA4IBQBAACwBgCdASoYACAAPu1oqU8ppiOiMBgIATAdiWwAnTLQgABAPtocFI90x8wGVBSLgO24XkbNpwjJMTWl55NTwAD2vAxBS8ZgC5l096v3xHEuZRM7UigWvhIUkdjSBWaVpe9q11XMeH7nOFUubeliLdQK2+3AHOh97Lf7IM8ywc39RNSqRn7VyKOoyvHDvLOTQwTtdekMWtrAMseb57cLGrhn7yKY4je0vTcTt8tgr9KSdLmXjoDHBlkvafyBl8uONloy/alROY7QAUGgyOHHOqHgpuU77isvlRWKsZNl4zu82EOKvTwu6phw9js7XhzIMeHRFx2+m+oiUOY4fTzOJijxLB9BJqX8V29kEL0hct9IJrfAAAA=')">
+            <source type="image/avif" srcset="assets/banners/editorial-01-640.avif 640w, assets/banners/editorial-01-960.avif 960w, assets/banners/editorial-01-1280.avif 1280w, assets/banners/editorial-01-1600.avif 1600w, assets/banners/editorial-01-2000.avif 2000w" sizes="(min-width: 900px) 50vw, 100vw">
+            <source type="image/webp" srcset="assets/banners/editorial-01-640.webp 640w, assets/banners/editorial-01-960.webp 960w, assets/banners/editorial-01-1280.webp 1280w, assets/banners/editorial-01-1600.webp 1600w, assets/banners/editorial-01-2000.webp 2000w" sizes="(min-width: 900px) 50vw, 100vw">
+            <img src="assets/banners/editorial-01-1280.webp" srcset="assets/banners/editorial-01-640.webp 640w, assets/banners/editorial-01-960.webp 960w, assets/banners/editorial-01-1280.webp 1280w, assets/banners/editorial-01-1600.webp 1600w, assets/banners/editorial-01-2000.webp 2000w" sizes="(min-width: 900px) 50vw, 100vw" width="4284" height="5712" alt="Duas modelos diante de uma parede verde-amarelada vestindo os bodies Viena amarelo e rosa com calças Balloon brancas" loading="eager" decoding="async" fetchpriority="high" draggable="false">
+          </picture>
+          <!-- /@picture -->
+        </div>
+      </figure>
+      <figure class="hero__photo hero__photo--b" style="--d:180ms">
+        <div class="hero__parallax" data-parallax="0.1">
+          <!-- @picture editorial-02 sizes="(min-width: 900px) 50vw, 100vw" fallback="1280" -->
+          <picture class="media" style="--ph:#9a7f5f;--lqip:url('data:image/webp;base64,UklGRgQBAABXRUJQVlA4IPgAAABQBgCdASoYACAAPu1ur1IppiQiqAgBMB2JYgCdMzQ3AdD2pO1fMTFGLh5aCtp8MRnVcPrZgc/czil6AADMoZUS516x+pIHvcF3oPoYxdIRA6RXTnr9yi01qhzv8ILbMnlRGadH3cn06lAK9cfI/IGNSgXnBHFIuvfaL/7+1s5er+wONkaz4VA8WWiy1I3IL4Uqh5Jk/uhaOjX3Wtcc87IIee5yh4bx+pS0oHbZ1rxyj/nj0gXNrgKt4G26rv2V9w14xsTASeQwrvFFvTIy5qx5R0Nj5hEnG90cZNIBWUeB9MMYtjdhqTrwoWrro2BQx3Gz0oH8rwoAAA==')">
+            <source type="image/avif" srcset="assets/banners/editorial-02-640.avif 640w, assets/banners/editorial-02-960.avif 960w, assets/banners/editorial-02-1280.avif 1280w, assets/banners/editorial-02-1600.avif 1600w, assets/banners/editorial-02-2000.avif 2000w" sizes="(min-width: 900px) 50vw, 100vw">
+            <source type="image/webp" srcset="assets/banners/editorial-02-640.webp 640w, assets/banners/editorial-02-960.webp 960w, assets/banners/editorial-02-1280.webp 1280w, assets/banners/editorial-02-1600.webp 1600w, assets/banners/editorial-02-2000.webp 2000w" sizes="(min-width: 900px) 50vw, 100vw">
+            <img src="assets/banners/editorial-02-1280.webp" srcset="assets/banners/editorial-02-640.webp 640w, assets/banners/editorial-02-960.webp 960w, assets/banners/editorial-02-1280.webp 1280w, assets/banners/editorial-02-1600.webp 1600w, assets/banners/editorial-02-2000.webp 2000w" sizes="(min-width: 900px) 50vw, 100vw" width="4284" height="5712" alt="Duas modelos vestindo a Bata Bali com estampa de poá marrom e branco" loading="lazy" decoding="async" draggable="false">
+          </picture>
+          <!-- /@picture -->
+        </div>
+      </figure>
+      <div class="hero__scrim" aria-hidden="true"></div>
+      <div class="hero__content">
+        <p class="eyebrow hero__eyebrow">Lançamentos</p>
+        <h1 class="hero__title" id="hero-title">
+          <span class="u-sr-only">Use Roma: seu novo look favorito está aqui</span>
+          <span class="wordmark" aria-hidden="true"><span class="wordmark__line"><span class="wordmark__char" style="--i:0">U</span><span class="wordmark__char" style="--i:1">s</span><span class="wordmark__char" style="--i:2">e</span></span><span class="wordmark__space"> </span><span class="wordmark__line"><span class="wordmark__char" style="--i:3">R</span><span class="wordmark__char" style="--i:4">o</span><span class="wordmark__char" style="--i:5">m</span><span class="wordmark__char" style="--i:6">a</span></span></span>
+        </h1>
+        <div class="hero__aside">
+          <p class="hero__tagline">Seu novo look favorito está aqui!</p>
+          <div class="hero__ctas">
+            <a class="btn btn--lg hero__cta" href="catalogo.html">Ver coleção <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+            <a class="btn btn--lg hero__cta-alt" href="#looks">Ver looks</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Letreiro que corre com a rolagem (decorativo: o texto está na seção da marca) -->
+  <div class="marquee" data-marquee="0.45" aria-hidden="true">
+    <div class="marquee__track">
+      <div class="marquee__group">
+        <span class="marquee__item marquee__item--fill">Use Roma</span>
+        <img class="marquee__sep" src="assets/logo/use-roma-logo-160.webp" alt="" width="160" height="160" loading="lazy" decoding="async">
+        <span class="marquee__item">Looks autênticos</span>
+        <img class="marquee__sep" src="assets/logo/use-roma-logo-160.webp" alt="" width="160" height="160" loading="lazy" decoding="async">
+        <span class="marquee__item marquee__item--fill">Modernos</span>
+        <img class="marquee__sep" src="assets/logo/use-roma-logo-160.webp" alt="" width="160" height="160" loading="lazy" decoding="async">
+        <span class="marquee__item">Cheios de personalidade</span>
+        <img class="marquee__sep" src="assets/logo/use-roma-logo-160.webp" alt="" width="160" height="160" loading="lazy" decoding="async">
+      </div>
+      <div class="marquee__group">
+        <span class="marquee__item marquee__item--fill">Use Roma</span>
+        <img class="marquee__sep" src="assets/logo/use-roma-logo-160.webp" alt="" width="160" height="160" loading="lazy" decoding="async">
+        <span class="marquee__item">Looks autênticos</span>
+        <img class="marquee__sep" src="assets/logo/use-roma-logo-160.webp" alt="" width="160" height="160" loading="lazy" decoding="async">
+        <span class="marquee__item marquee__item--fill">Modernos</span>
+        <img class="marquee__sep" src="assets/logo/use-roma-logo-160.webp" alt="" width="160" height="160" loading="lazy" decoding="async">
+        <span class="marquee__item">Cheios de personalidade</span>
+        <img class="marquee__sep" src="assets/logo/use-roma-logo-160.webp" alt="" width="160" height="160" loading="lazy" decoding="async">
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- Categorias                                                    -->
+  <!-- ============================================================ -->
+  <section class="section categories" id="categorias" aria-labelledby="cat-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-head__titles">
+          <p class="eyebrow">Categorias</p>
+          <h2 class="section-head__title" id="cat-title" data-reveal>Escolha por peça</h2>
+        </div>
+        <a class="link-arrow hide-sm" href="catalogo.html">Ver tudo <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+      </div>
+      <ul class="cat-grid" role="list" data-reveal-group>
+        <li class="cat-card" data-reveal>
+          <a class="cat-card__link" href="catalogo.html?categoria=bodies">
+            <div class="cat-card__media" data-tilt="4">
+              <!-- @picture produto:body-poa:1 sizes="(min-width: 900px) 23vw, 46vw" alt="" fallback="600" -->
+              <picture class="media" style="--ph:#7c705b;--lqip:url('data:image/webp;base64,UklGRiQBAABXRUJQVlA4IBgBAABQBgCdASoYACAAPu1ur1IppiQiqAgBMB2JbACdMoSA/8WrqoMSO+q7FX9p4drxjPk+nU4mt5w0m94N0AD+z3X2AGBcndqCmAtKuE5t3k5KMSbAlv7i5STiHlVyb0fW073QgQu7xYQrStCgSd3ieDyhuX63L/wcQEGk+CN8VYu3FkQ5OmoGdVablWcuzhef3q5FtQpWg3mymV4q4rBdJPsSYECRu1TIlEjWZJqeLhdtfqa2TReNEbcX0B7hBXqQtEn8PU+LFRIrMqjsFnMS1nqFrkT52/L/9AaTf14R3ivrNE/1uhcIMvU9OzvpLaYvBOYEE8Ein7dUdsKWseLtdlZVr9i7NlbyZFuCub3LxbAGTmBjR0xwKIAA')">
+                <source type="image/avif" srcset="assets/products/body-poa/body-poa-01-400.avif 400w, assets/products/body-poa/body-poa-01-600.avif 600w, assets/products/body-poa/body-poa-01-900.avif 900w, assets/products/body-poa/body-poa-01-1200.avif 1200w" sizes="(min-width: 900px) 23vw, 46vw">
+                <source type="image/webp" srcset="assets/products/body-poa/body-poa-01-400.webp 400w, assets/products/body-poa/body-poa-01-600.webp 600w, assets/products/body-poa/body-poa-01-900.webp 900w, assets/products/body-poa/body-poa-01-1200.webp 1200w, assets/products/body-poa/body-poa-01-1600.webp 1600w, assets/products/body-poa/body-poa-01-2000.webp 2000w" sizes="(min-width: 900px) 23vw, 46vw">
+                <img src="assets/products/body-poa/body-poa-01-600.webp" srcset="assets/products/body-poa/body-poa-01-400.webp 400w, assets/products/body-poa/body-poa-01-600.webp 600w, assets/products/body-poa/body-poa-01-900.webp 900w, assets/products/body-poa/body-poa-01-1200.webp 1200w, assets/products/body-poa/body-poa-01-1600.webp 1600w, assets/products/body-poa/body-poa-01-2000.webp 2000w" sizes="(min-width: 900px) 23vw, 46vw" width="4284" height="5712" alt="" loading="lazy" decoding="async" draggable="false">
+              </picture>
+              <!-- /@picture -->
+            </div>
+            <div class="cat-card__body">
+              <h3 class="cat-card__title">Bodies</h3>
+              <span class="cat-card__count" data-cat-count="bodies">2 peças</span>
+              <span class="cat-card__arrow" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up-right"/></svg></span>
+            </div>
+          </a>
+        </li>
+        <li class="cat-card" data-reveal>
+          <a class="cat-card__link" href="catalogo.html?categoria=batas-e-blusas">
+            <div class="cat-card__media" data-tilt="4">
+              <!-- @picture produto:bata-peplum-renda:1 sizes="(min-width: 900px) 23vw, 46vw" alt="" fallback="600" -->
+              <picture class="media" style="--ph:#938464;--lqip:url('data:image/webp;base64,UklGRhQBAABXRUJQVlA4IAgBAABwBgCdASoYACAAPu1sqlGppaOiqAqpMB2JaACdMsyHG54TWqWzoCnokAL6PtmXpKiBlZFcpQ79+hV7zSAA+pcwkKJ2VoEIAs8q3YgqC3N7n4kM2WDhDl8YZBz3hzox+Pl6DYaQUcXp0foqW5VbVVfbr5ek8zr1caylOy5dVIE1cf7sWCfmfVzECngC5qSfGlXtYdqxLdY+gGfAh38199e2BIWqA0OMXAvqmyizvgHPcuQWtul6OVftg3rkHIjn3UpJ5vVesa7rxY9aw6Z+g52OAAZSVhWnHV4hu/frB11X15zi9fMOWdS1cM9c+gH9ly+Rc801oM1wjLhPmEXcaxxRX+Wb/ybiAAA=')">
+                <source type="image/avif" srcset="assets/products/bata-peplum-renda/bata-peplum-renda-01-400.avif 400w, assets/products/bata-peplum-renda/bata-peplum-renda-01-600.avif 600w, assets/products/bata-peplum-renda/bata-peplum-renda-01-900.avif 900w, assets/products/bata-peplum-renda/bata-peplum-renda-01-1200.avif 1200w" sizes="(min-width: 900px) 23vw, 46vw">
+                <source type="image/webp" srcset="assets/products/bata-peplum-renda/bata-peplum-renda-01-400.webp 400w, assets/products/bata-peplum-renda/bata-peplum-renda-01-600.webp 600w, assets/products/bata-peplum-renda/bata-peplum-renda-01-900.webp 900w, assets/products/bata-peplum-renda/bata-peplum-renda-01-1200.webp 1200w, assets/products/bata-peplum-renda/bata-peplum-renda-01-1600.webp 1600w, assets/products/bata-peplum-renda/bata-peplum-renda-01-2000.webp 2000w" sizes="(min-width: 900px) 23vw, 46vw">
+                <img src="assets/products/bata-peplum-renda/bata-peplum-renda-01-600.webp" srcset="assets/products/bata-peplum-renda/bata-peplum-renda-01-400.webp 400w, assets/products/bata-peplum-renda/bata-peplum-renda-01-600.webp 600w, assets/products/bata-peplum-renda/bata-peplum-renda-01-900.webp 900w, assets/products/bata-peplum-renda/bata-peplum-renda-01-1200.webp 1200w, assets/products/bata-peplum-renda/bata-peplum-renda-01-1600.webp 1600w, assets/products/bata-peplum-renda/bata-peplum-renda-01-2000.webp 2000w" sizes="(min-width: 900px) 23vw, 46vw" width="4284" height="5712" alt="" loading="lazy" decoding="async" draggable="false">
+              </picture>
+              <!-- /@picture -->
+            </div>
+            <div class="cat-card__body">
+              <h3 class="cat-card__title">Batas e blusas</h3>
+              <span class="cat-card__count" data-cat-count="batas-e-blusas">3 peças</span>
+              <span class="cat-card__arrow" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up-right"/></svg></span>
+            </div>
+          </a>
+        </li>
+        <li class="cat-card" data-reveal>
+          <a class="cat-card__link" href="catalogo.html?categoria=camisas">
+            <div class="cat-card__media" data-tilt="4">
+              <!-- @picture produto:camisa-listrada-linho:1 sizes="(min-width: 900px) 23vw, 46vw" alt="" fallback="600" -->
+              <picture class="media" style="--ph:#a6988b;--lqip:url('data:image/webp;base64,UklGRjABAABXRUJQVlA4ICQBAABQBwCdASoYACAAPu1sq06ppqOiMBgIATAdiWQAnTLLwr6AK5eOcDev5pcTU1xdJgO8nOLgHQc7bk0sjx5JGk561t8AAP7pgAmbU4so5QzvhjmSBpk/K4o2WgQRJv841npqi1OsU/7b7CtfPGYN9ppq76ZeSbAlxoGNQU96IGSb/AknhgaL64BJLRZxhv2KEhGJabRYRanjkCe5zrK66wwVgiCiFw07e499iMR4WXiWi6OrFp6QyQE0b3LVRjq1YGeG++DT+0xZzPjTSm9oFacpNemL8SqmunXlj/yCTidH8EBiE92Pa+gQtnvkqBuHDYYX5qB5WbOlF5vrvo96EnO4DOixWivG5MAnsqAigQqlmfPkw58+cdIm0l3E2vE3n77AqAAA')">
+                <source type="image/avif" srcset="assets/products/camisa-listrada-linho/camisa-listrada-linho-01-400.avif 400w, assets/products/camisa-listrada-linho/camisa-listrada-linho-01-600.avif 600w, assets/products/camisa-listrada-linho/camisa-listrada-linho-01-900.avif 900w, assets/products/camisa-listrada-linho/camisa-listrada-linho-01-1200.avif 1200w" sizes="(min-width: 900px) 23vw, 46vw">
+                <source type="image/webp" srcset="assets/products/camisa-listrada-linho/camisa-listrada-linho-01-400.webp 400w, assets/products/camisa-listrada-linho/camisa-listrada-linho-01-600.webp 600w, assets/products/camisa-listrada-linho/camisa-listrada-linho-01-900.webp 900w, assets/products/camisa-listrada-linho/camisa-listrada-linho-01-1200.webp 1200w, assets/products/camisa-listrada-linho/camisa-listrada-linho-01-1600.webp 1600w, assets/products/camisa-listrada-linho/camisa-listrada-linho-01-2000.webp 2000w" sizes="(min-width: 900px) 23vw, 46vw">
+                <img src="assets/products/camisa-listrada-linho/camisa-listrada-linho-01-600.webp" srcset="assets/products/camisa-listrada-linho/camisa-listrada-linho-01-400.webp 400w, assets/products/camisa-listrada-linho/camisa-listrada-linho-01-600.webp 600w, assets/products/camisa-listrada-linho/camisa-listrada-linho-01-900.webp 900w, assets/products/camisa-listrada-linho/camisa-listrada-linho-01-1200.webp 1200w, assets/products/camisa-listrada-linho/camisa-listrada-linho-01-1600.webp 1600w, assets/products/camisa-listrada-linho/camisa-listrada-linho-01-2000.webp 2000w" sizes="(min-width: 900px) 23vw, 46vw" width="4284" height="5712" alt="" loading="lazy" decoding="async" draggable="false">
+              </picture>
+              <!-- /@picture -->
+            </div>
+            <div class="cat-card__body">
+              <h3 class="cat-card__title">Camisas</h3>
+              <span class="cat-card__count" data-cat-count="camisas">1 peça</span>
+              <span class="cat-card__arrow" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up-right"/></svg></span>
+            </div>
+          </a>
+        </li>
+        <li class="cat-card" data-reveal>
+          <a class="cat-card__link" href="catalogo.html?categoria=calcas">
+            <div class="cat-card__media" data-tilt="4">
+              <!-- @picture produto:calca-balloon-sarja:1 sizes="(min-width: 900px) 23vw, 46vw" alt="" fallback="600" -->
+              <picture class="media" style="--ph:#a48e6c;--lqip:url('data:image/webp;base64,UklGRiABAABXRUJQVlA4IBQBAACwBgCdASoYACAAPu1oqU8ppiOiMBgIATAdiWwAnTLQgABAPtocFI90x8wGVBSLgO24XkbNpwjJMTWl55NTwAD2vAxBS8ZgC5l096v3xHEuZRM7UigWvhIUkdjSBWaVpe9q11XMeH7nOFUubeliLdQK2+3AHOh97Lf7IM8ywc39RNSqRn7VyKOoyvHDvLOTQwTtdekMWtrAMseb57cLGrhn7yKY4je0vTcTt8tgr9KSdLmXjoDHBlkvafyBl8uONloy/alROY7QAUGgyOHHOqHgpuU77isvlRWKsZNl4zu82EOKvTwu6phw9js7XhzIMeHRFx2+m+oiUOY4fTzOJijxLB9BJqX8V29kEL0hct9IJrfAAAA=')">
+                <source type="image/avif" srcset="assets/products/calca-balloon-sarja/calca-balloon-sarja-01-400.avif 400w, assets/products/calca-balloon-sarja/calca-balloon-sarja-01-600.avif 600w, assets/products/calca-balloon-sarja/calca-balloon-sarja-01-900.avif 900w, assets/products/calca-balloon-sarja/calca-balloon-sarja-01-1200.avif 1200w" sizes="(min-width: 900px) 23vw, 46vw">
+                <source type="image/webp" srcset="assets/products/calca-balloon-sarja/calca-balloon-sarja-01-400.webp 400w, assets/products/calca-balloon-sarja/calca-balloon-sarja-01-600.webp 600w, assets/products/calca-balloon-sarja/calca-balloon-sarja-01-900.webp 900w, assets/products/calca-balloon-sarja/calca-balloon-sarja-01-1200.webp 1200w, assets/products/calca-balloon-sarja/calca-balloon-sarja-01-1600.webp 1600w, assets/products/calca-balloon-sarja/calca-balloon-sarja-01-2000.webp 2000w" sizes="(min-width: 900px) 23vw, 46vw">
+                <img src="assets/products/calca-balloon-sarja/calca-balloon-sarja-01-600.webp" srcset="assets/products/calca-balloon-sarja/calca-balloon-sarja-01-400.webp 400w, assets/products/calca-balloon-sarja/calca-balloon-sarja-01-600.webp 600w, assets/products/calca-balloon-sarja/calca-balloon-sarja-01-900.webp 900w, assets/products/calca-balloon-sarja/calca-balloon-sarja-01-1200.webp 1200w, assets/products/calca-balloon-sarja/calca-balloon-sarja-01-1600.webp 1600w, assets/products/calca-balloon-sarja/calca-balloon-sarja-01-2000.webp 2000w" sizes="(min-width: 900px) 23vw, 46vw" width="4284" height="5712" alt="" loading="lazy" decoding="async" draggable="false">
+              </picture>
+              <!-- /@picture -->
+            </div>
+            <div class="cat-card__body">
+              <h3 class="cat-card__title">Calças</h3>
+              <span class="cat-card__count" data-cat-count="calcas">1 peça</span>
+              <span class="cat-card__arrow" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up-right"/></svg></span>
+            </div>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- Lançamentos (cards renderizados por home.js)                  -->
+  <!-- ============================================================ -->
+  <section class="section section--tight launches" id="lancamentos" aria-labelledby="launch-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-head__titles">
+          <p class="eyebrow">Lançamentos</p>
+          <h2 class="section-head__title" id="launch-title" data-reveal>Peças da coleção</h2>
+          <p class="section-head__text">Toque em uma peça para ver fotos, cores e tamanhos.</p>
+        </div>
+        <div class="scroller__nav hide-sm">
+          <button class="scroller__btn" type="button" data-scroller-prev aria-label="Peças anteriores" aria-controls="launch-track"><svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg></button>
+          <button class="scroller__btn" type="button" data-scroller-next aria-label="Próximas peças" aria-controls="launch-track"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <div class="scroller" data-scroller>
+      <ul class="scroller__track" id="launch-track" role="list" aria-label="Lançamentos" data-home-launches>
+        <noscript><li><a class="btn btn--primary" href="catalogo.html">Ver a coleção</a></li></noscript>
+      </ul>
+      <div class="scroller__progress" aria-hidden="true"><div class="scroller__bar"></div></div>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- Looks editoriais                                              -->
+  <!-- ============================================================ -->
+  <section class="section looks" id="looks" aria-labelledby="looks-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-head__titles">
+          <p class="eyebrow">Looks</p>
+          <h2 class="section-head__title" id="looks-title" data-reveal>Combine do seu jeito</h2>
+          <p class="section-head__text">As peças das fotos, prontas para levar.</p>
+        </div>
+      </div>
+      <div class="looks__list">
+        <article class="look" aria-labelledby="look-1-title">
+          <figure class="look__media" data-reveal="mask">
+            <div class="look__parallax" data-parallax="0.07">
+              <!-- @picture editorial-03 sizes="(min-width: 900px) 56vw, 100vw" fallback="1280" -->
+              <picture class="media" style="--ph:#7c705b;--lqip:url('data:image/webp;base64,UklGRiQBAABXRUJQVlA4IBgBAABQBgCdASoYACAAPu1ur1IppiQiqAgBMB2JbACdMoSA/8WrqoMSO+q7FX9p4drxjPk+nU4mt5w0m94N0AD+z3X2AGBcndqCmAtKuE5t3k5KMSbAlv7i5STiHlVyb0fW073QgQu7xYQrStCgSd3ieDyhuX63L/wcQEGk+CN8VYu3FkQ5OmoGdVablWcuzhef3q5FtQpWg3mymV4q4rBdJPsSYECRu1TIlEjWZJqeLhdtfqa2TReNEbcX0B7hBXqQtEn8PU+LFRIrMqjsFnMS1nqFrkT52/L/9AaTf14R3ivrNE/1uhcIMvU9OzvpLaYvBOYEE8Ein7dUdsKWseLtdlZVr9i7NlbyZFuCub3LxbAGTmBjR0xwKIAA')">
+                <source type="image/avif" srcset="assets/banners/editorial-03-640.avif 640w, assets/banners/editorial-03-960.avif 960w, assets/banners/editorial-03-1280.avif 1280w, assets/banners/editorial-03-1600.avif 1600w, assets/banners/editorial-03-2000.avif 2000w" sizes="(min-width: 900px) 56vw, 100vw">
+                <source type="image/webp" srcset="assets/banners/editorial-03-640.webp 640w, assets/banners/editorial-03-960.webp 960w, assets/banners/editorial-03-1280.webp 1280w, assets/banners/editorial-03-1600.webp 1600w, assets/banners/editorial-03-2000.webp 2000w" sizes="(min-width: 900px) 56vw, 100vw">
+                <img src="assets/banners/editorial-03-1280.webp" srcset="assets/banners/editorial-03-640.webp 640w, assets/banners/editorial-03-960.webp 960w, assets/banners/editorial-03-1280.webp 1280w, assets/banners/editorial-03-1600.webp 1600w, assets/banners/editorial-03-2000.webp 2000w" sizes="(min-width: 900px) 56vw, 100vw" width="4284" height="5712" alt="Três modelos vestindo o Body Poá nas cores preto, marrom e branco, com calças jeans" loading="lazy" decoding="async" draggable="false">
+              </picture>
+              <!-- /@picture -->
+            </div>
+          </figure>
+          <div class="look__info" data-reveal>
+            <p class="look__index" aria-hidden="true">01</p>
+            <h3 class="look__title" id="look-1-title">Poá em três tons</h3>
+            <p class="look__text">O Body Poá nas cores preto, marrom e branco, usado com jeans.</p>
+            <ul class="look__products" role="list" aria-label="Peças deste look" data-look-products="editorial-03">
+              <li><a class="link-arrow" href="produto.html?id=body-poa">Ver Body Poá <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></li>
+            </ul>
+          </div>
+        </article>
+        <article class="look look--reverse" aria-labelledby="look-2-title">
+          <figure class="look__media" data-reveal="mask">
+            <div class="look__parallax" data-parallax="0.07">
+              <!-- @picture editorial-04 sizes="(min-width: 900px) 56vw, 100vw" fallback="1280" -->
+              <picture class="media" style="--ph:#9b8d74;--lqip:url('data:image/webp;base64,UklGRgwBAABXRUJQVlA4IAABAAAQBgCdASoYACAAPu1qrVCppaQiqAqpMB2JaACsMyGvQCo+oymhHZq9BhAi7BVCoYX0/wq4CTJ4gAAA/rU2KOHIaZEaYVeBxUZs2ZcfcL2ljv0Ibvntqjm1mERwODdftrhkGNJ05StZWnoCsIrGLvb6+2EReY/rQom6oDhzUk4bXbBI0/Q6E0XnNv3GwM0TF9S5O4VKev8w/Xlc1WBP3ArnPgZmAQzrpMbKG4Y29W1xQHp6wQkpNkRpmsPv0kdFpInptawPQw1I6E2tQl3ujVyj/KoLTVTKGRk7tdqFUAMvoXpZ1rqjkejyWe1i4B4/VF/TbEoumQMLT9W21IoOAAAA')">
+                <source type="image/avif" srcset="assets/banners/editorial-04-640.avif 640w, assets/banners/editorial-04-960.avif 960w, assets/banners/editorial-04-1280.avif 1280w, assets/banners/editorial-04-1600.avif 1600w, assets/banners/editorial-04-2000.avif 2000w" sizes="(min-width: 900px) 56vw, 100vw">
+                <source type="image/webp" srcset="assets/banners/editorial-04-640.webp 640w, assets/banners/editorial-04-960.webp 960w, assets/banners/editorial-04-1280.webp 1280w, assets/banners/editorial-04-1600.webp 1600w, assets/banners/editorial-04-2000.webp 2000w" sizes="(min-width: 900px) 56vw, 100vw">
+                <img src="assets/banners/editorial-04-1280.webp" srcset="assets/banners/editorial-04-640.webp 640w, assets/banners/editorial-04-960.webp 960w, assets/banners/editorial-04-1280.webp 1280w, assets/banners/editorial-04-1600.webp 1600w, assets/banners/editorial-04-2000.webp 2000w" sizes="(min-width: 900px) 56vw, 100vw" width="4284" height="5712" alt="Duas modelos de óculos escuros vestindo a Blusa Curta Manga Longa Bordada amarela e marrom" loading="lazy" decoding="async" draggable="false">
+              </picture>
+              <!-- /@picture -->
+            </div>
+          </figure>
+          <div class="look__info" data-reveal>
+            <p class="look__index" aria-hidden="true">02</p>
+            <h3 class="look__title" id="look-2-title">Bordado em dois tons</h3>
+            <p class="look__text">A Blusa Curta Manga Longa Bordada nas cores amarela e marrom.</p>
+            <ul class="look__products" role="list" aria-label="Peças deste look" data-look-products="editorial-04">
+              <li><a class="link-arrow" href="produto.html?id=blusa-curta-manga-longa-bordada">Ver Blusa Bordada <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- Nossa história (moeda 3D + frase que acende)                  -->
+  <!-- ============================================================ -->
+  <section class="section section--lilac brand" id="marca" aria-labelledby="brand-title">
+    <div class="container brand__grid">
+      <div class="brand__coin coin3d" data-coin aria-hidden="true">
+        <div class="coin3d__body">
+          <div class="coin3d__edge"><i style="--z:1"></i><i style="--z:2"></i><i style="--z:3"></i><i style="--z:4"></i><i style="--z:5"></i><i style="--z:6"></i><i style="--z:7"></i><i style="--z:8"></i><i style="--z:9"></i><i style="--z:10"></i></div>
+          <img class="coin3d__face coin3d__face--back" src="assets/logo/use-roma-logo-640.webp" alt="" width="640" height="640" loading="lazy" decoding="async">
+          <img class="coin3d__face" src="assets/logo/use-roma-logo-640.webp" alt="" width="640" height="640" loading="lazy" decoding="async">
+        </div>
+        <span class="brand__coin-shadow"></span>
+      </div>
+      <div class="brand__text">
+        <h2 class="eyebrow" id="brand-title">Nossa história</h2>
+        <p class="statement" data-statement>A Use Roma nasceu para transformar versatilidade em estilo. Looks autênticos, modernos e cheios de personalidade para acompanhar você em todos os momentos.</p>
+        <p class="brand__sign">Seu novo look favorito está aqui!</p>
+        <a class="link-arrow" href="https://instagram.com/useroma__" data-ig-link target="_blank" rel="noopener">Acompanhe no Instagram <span data-ig-display>@useroma__</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg><span class="u-sr-only"> (abre em nova aba)</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- Vantagens                                                     -->
+  <!-- ============================================================ -->
+  <section class="section section--tight perks" aria-labelledby="perks-title">
+    <div class="container">
+      <h2 class="u-sr-only" id="perks-title">Como comprar na Use Roma</h2>
+      <ul class="benefits" role="list" data-reveal-group>
+        <li class="benefit" data-reveal><span class="benefit__icon" aria-hidden="true"><svg class="icon"><use href="#i-pix"/></svg></span><h3 class="benefit__title">Pix e cartão de crédito</h3><p class="benefit__text">As formas de pagamento aceitas pela loja.</p></li>
+        <li class="benefit" data-reveal><span class="benefit__icon" aria-hidden="true"><svg class="icon"><use href="#i-card"/></svg></span><h3 class="benefit__title">Parcelamento no cartão</h3><p class="benefit__text">Parcelas conforme o valor da compra.</p></li>
+        <li class="benefit" data-reveal><span class="benefit__icon" aria-hidden="true"><svg class="icon"><use href="#i-truck"/></svg></span><h3 class="benefit__title">Frete calculado pelo CEP</h3><p class="benefit__text">Prazo e valor antes de finalizar.</p></li>
+        <li class="benefit" data-reveal><span class="benefit__icon" aria-hidden="true"><svg class="icon"><use href="#i-whatsapp"/></svg></span><h3 class="benefit__title">Atendimento pelo WhatsApp</h3><p class="benefit__text">Tire dúvidas de tamanho e pedidos.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- Newsletter (demonstração: só valida)                          -->
+  <!-- ============================================================ -->
+  <section class="section section--sand news" aria-labelledby="news-title">
+    <div class="container news__grid">
+      <div class="news__text" data-reveal>
+        <p class="eyebrow">Novidades</p>
+        <h2 class="section-head__title" id="news-title">Fique por dentro dos lançamentos</h2>
+        <p class="lead">Cadastre seu e-mail para receber as novidades da Use Roma.</p>
+      </div>
+      <form class="newsletter__form" data-newsletter novalidate data-reveal>
+        <label class="label" for="news-email">Seu e-mail</label>
+        <div class="input-group">
+          <input class="input" id="news-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="teste@exemplo.com" aria-describedby="news-erro news-dica">
+          <button class="btn btn--primary" type="submit">Cadastrar</button>
+        </div>
+        <p class="field__error" id="news-erro"></p>
+        <p class="field__hint" id="news-dica">Demonstração: use um e-mail fictício. Nada é enviado nem guardado.</p>
+        <p class="newsletter__status" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- @partial:footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__top">
+      <div class="site-footer__brand">
+        <img class="site-footer__logo" src="assets/logo/use-roma-logo-160.webp" srcset="assets/logo/use-roma-logo-160.webp 160w, assets/logo/use-roma-logo-320.webp 320w" sizes="72px" width="160" height="160" alt="Use Roma" loading="lazy" decoding="async">
+        <p class="site-footer__about">A Use Roma nasceu para transformar versatilidade em estilo. Looks autênticos, modernos e cheios de personalidade para acompanhar você em todos os momentos.</p>
+        <div class="site-footer__social">
+          <a href="https://instagram.com/useroma__" data-ig-link target="_blank" rel="noopener" aria-label="Instagram da Use Roma (abre em nova aba)"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+          <a href="https://wa.me/5531995885039" data-wa-link target="_blank" rel="noopener" aria-label="WhatsApp da Use Roma (abre em nova aba)"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
+        </div>
+      </div>
+      <div class="site-footer__cols">
+        <nav aria-labelledby="ft-comprar">
+          <h2 class="site-footer__title" id="ft-comprar">Comprar</h2>
+          <ul class="site-footer__list" role="list">
+            <li><a href="catalogo.html">Ver tudo</a></li>
+            <li><a href="catalogo.html?categoria=bodies">Bodies</a></li>
+            <li><a href="catalogo.html?categoria=batas-e-blusas">Batas e blusas</a></li>
+            <li><a href="catalogo.html?categoria=camisas">Camisas</a></li>
+            <li><a href="catalogo.html?categoria=calcas">Calças</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="ft-ajuda">
+          <h2 class="site-footer__title" id="ft-ajuda">Ajuda</h2>
+          <ul class="site-footer__list" role="list">
+            <li><a href="rastreio.html">Rastrear pedido</a></li>
+            <li><a href="politicas.html#envio">Envio e prazos</a></li>
+            <li><a href="politicas.html#trocas">Trocas e devoluções</a></li>
+            <li><a href="politicas.html#pagamento">Pagamento</a></li>
+            <li><a href="politicas.html#privacidade">Privacidade</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="ft-conta">
+          <h2 class="site-footer__title" id="ft-conta">Sua conta</h2>
+          <ul class="site-footer__list" role="list">
+            <li><a href="conta.html">Minha conta</a></li>
+            <li><a href="favoritos.html">Favoritos</a></li>
+            <li><a href="carrinho.html">Sacola</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2 class="site-footer__title">Atendimento</h2>
+          <ul class="site-footer__list" role="list">
+            <li><a href="https://wa.me/5531995885039" data-wa-link target="_blank" rel="noopener">WhatsApp <span data-wa-display>(31) 99588-5039</span><span class="u-sr-only"> (abre em nova aba)</span></a></li>
+            <li><a href="https://instagram.com/useroma__" data-ig-link target="_blank" rel="noopener">Instagram <span data-ig-display>@useroma__</span><span class="u-sr-only"> (abre em nova aba)</span></a></li>
+          </ul>
+          <h2 class="site-footer__title site-footer__title--spaced">Formas de pagamento</h2>
+          <ul class="site-footer__pay" role="list">
+            <li>Pix</li><li>Visa</li><li>Mastercard</li><li>Elo</li><li>American Express</li><li>Hipercard</li><li>Diners Club</li><li>Discover</li><li>Aura</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <p>© <span data-year>2026</span> Use Roma. Todos os direitos reservados.</p>
+      <p class="site-footer__demo" data-demo-only><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><span>Loja em modo demonstração: nenhuma compra, pagamento ou envio é processado.</span></p>
+    </div>
+  </div>
+</footer>
+<!-- /@partial:footer -->
+<!-- @partial:overlays -->
+<aside aria-label="Atendimento rápido"><a class="wa-float" href="https://wa.me/5531995885039" data-wa-link data-wa-text="Olá! Vim pelo site da Use Roma e quero tirar uma dúvida." target="_blank" rel="noopener" aria-label="Falar com a Use Roma no WhatsApp (abre em nova aba)"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a></aside>
+
+<dialog class="dialog dialog--drawer dialog--left" id="menu-drawer" aria-labelledby="menu-title">
+  <div class="drawer">
+    <div class="dialog__head">
+      <h2 class="dialog__title" id="menu-title" tabindex="-1" data-menu-title>Menu</h2>
+      <button class="icon-btn" type="button" data-dialog-close aria-label="Fechar menu"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="drawer__body">
+      <nav aria-label="Categorias">
+        <ul class="menu-nav" role="list">
+          <li><a class="menu-nav__link" href="catalogo.html" style="--i:0">Ver tudo <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></li>
+          <li><a class="menu-nav__link" href="catalogo.html?categoria=bodies" style="--i:1">Bodies <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></li>
+          <li><a class="menu-nav__link" href="catalogo.html?categoria=batas-e-blusas" style="--i:2">Batas e blusas <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></li>
+          <li><a class="menu-nav__link" href="catalogo.html?categoria=camisas" style="--i:3">Camisas <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></li>
+          <li><a class="menu-nav__link" href="catalogo.html?categoria=calcas" style="--i:4">Calças <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></li>
+        </ul>
+      </nav>
+      <ul class="menu-secondary" role="list">
+        <li><a href="favoritos.html"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg>Favoritos</a></li>
+        <li><a href="conta.html"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg>Minha conta</a></li>
+        <li><a href="rastreio.html"><svg class="icon" aria-hidden="true"><use href="#i-package"/></svg>Rastrear pedido</a></li>
+        <li><a href="politicas.html"><svg class="icon" aria-hidden="true"><use href="#i-receipt"/></svg>Políticas da loja</a></li>
+        <li><a href="contato.html"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Contato</a></li>
+        <li><a href="https://wa.me/5531995885039" data-wa-link target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>WhatsApp <span data-wa-display>(31) 99588-5039</span><span class="u-sr-only"> (abre em nova aba)</span></a></li>
+        <li><a href="https://instagram.com/useroma__" data-ig-link target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg>Instagram <span data-ig-display>@useroma__</span><span class="u-sr-only"> (abre em nova aba)</span></a></li>
+      </ul>
+      <div class="menu-foot" aria-hidden="true">
+        <img src="assets/logo/use-roma-logo-160.webp" width="160" height="160" alt="" loading="lazy" decoding="async">
+        <p>Seu novo look favorito está aqui!</p>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="dialog dialog--search" id="search-dialog" aria-labelledby="search-title">
+  <div class="search-panel">
+    <h2 class="u-sr-only" id="search-title">Buscar na loja</h2>
+    <form class="search-form" role="search" action="catalogo.html" method="get" data-search-form>
+      <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+      <label class="u-sr-only" for="search-input">Buscar peças, cores ou categorias</label>
+      <input class="search-input" id="search-input" name="q" type="search" placeholder="Buscar peças, cores, categorias" autocomplete="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-listbox">
+      <button class="icon-btn" type="button" data-search-clear hidden aria-label="Limpar busca"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      <button class="btn btn--ghost btn--sm" type="button" data-dialog-close>Fechar</button>
+    </form>
+    <div class="search-results">
+      <div class="search-results" data-search-idle></div>
+      <div class="search-results search-results--split" id="search-listbox" role="listbox" aria-label="Sugestões de busca" hidden></div>
+      <div data-search-empty hidden></div>
+      <div class="search-foot" data-search-foot hidden>
+        <a class="link-arrow" href="catalogo.html" data-search-all>Ver todos os resultados <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+        <p class="search-hint hide-sm" aria-hidden="true"><kbd>↑</kbd> <kbd>↓</kbd> navegar · <kbd>Enter</kbd> abrir · <kbd>Esc</kbd> fechar</p>
+      </div>
+    </div>
+    <p class="u-sr-only" role="status" data-search-status></p>
+  </div>
+</dialog>
+
+<dialog class="dialog dialog--drawer" id="cart-drawer" aria-labelledby="cart-title">
+  <div class="drawer">
+    <div class="dialog__head">
+      <h2 class="dialog__title" id="cart-title" tabindex="-1" data-cart-title>Sacola <span data-cart-title-count></span></h2>
+      <button class="icon-btn" type="button" data-dialog-close aria-label="Fechar sacola"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="drawer__body" data-cart-body></div>
+    <div class="drawer__foot" data-cart-foot hidden></div>
+  </div>
+</dialog>
+
+<dialog class="dialog dialog--sheet" id="quick-add" aria-labelledby="quick-add-title">
+  <div class="dialog__head">
+    <h2 class="dialog__title" id="quick-add-title" tabindex="-1">Escolha as opções</h2>
+    <button class="icon-btn" type="button" data-dialog-close aria-label="Fechar"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+  <div class="quick" data-quick-body></div>
+</dialog>
+<!-- /@partial:overlays -->
+</body>
+</html>

@@ -1,0 +1,1720 @@
+[
+  {
+    "nuvemshop_product_id": 370957665,
+    "name": "Camisa Listrada Linho",
+    "url": "https://useroma2.lojavirtualnuvem.com.br/produtos/camisa-listrada-linho-6puhn/",
+    "slug_source": "camisa-listrada-linho-6puhn",
+    "tags": [],
+    "breadcrumbs": [
+      "Início",
+      "Produtos",
+      "Camisa Listrada Linho"
+    ],
+    "ld_description": "Leve, fresca e versátil, disponível nas cores rosa e branco ou azul e branco. Perfeita para usar com shorts, calças ou saias, em looks casuais e elegantes.",
+    "weight_kg": 0.3,
+    "ld_inventory": null,
+    "ld_availability": "http://schema.org/InStock",
+    "price_display": "R$79,90",
+    "compare_display": "",
+    "variant_groups": [
+      {
+        "index": 0,
+        "label": "Cor",
+        "options": [
+          "Azul",
+          "Rosa"
+        ]
+      },
+      {
+        "index": 1,
+        "label": "Tamanho",
+        "options": [
+          "P",
+          "M",
+          "G"
+        ]
+      }
+    ],
+    "description": [
+      {
+        "type": "p",
+        "text": "Leve, fresca e versátil, disponível nas cores rosa e branco ou azul e branco. Perfeita para usar com shorts, calças ou saias, em looks casuais e elegantes.",
+        "html": "Leve, fresca e versátil, disponível nas cores <strong data-start=\"79\" data-end=\"96\">rosa e branco</strong> ou <strong data-start=\"100\" data-end=\"117\">azul e branco</strong>. Perfeita para usar com shorts, calças ou saias, em looks casuais e elegantes."
+      }
+    ],
+    "gallery": [
+      {
+        "base": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/camisa-listra-1-424a9069e0d725449117907852765260",
+        "largest": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/camisa-listra-1-424a9069e0d725449117907852765260-1024-1024.webp",
+        "widths": [
+          50,
+          100,
+          240,
+          320,
+          480,
+          640,
+          1024,
+          1920,
+          2560,
+          3840
+        ],
+        "alt": "Camisa Listrada Linho",
+        "width": 4284,
+        "height": 5712
+      },
+      {
+        "base": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/camisa-listra-2-27322cfbab3f63cff617907852763082",
+        "largest": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/camisa-listra-2-27322cfbab3f63cff617907852763082-1024-1024.webp",
+        "widths": [
+          50,
+          100,
+          240,
+          320,
+          480,
+          640,
+          1024,
+          1920,
+          2560,
+          3840
+        ],
+        "alt": "Camisa Listrada Linho - comprar online",
+        "width": 4284,
+        "height": 5712
+      }
+    ],
+    "variants": [
+      {
+        "nuvemshop_variant_id": 1608889772,
+        "options": {
+          "Cor": "Azul",
+          "Tamanho": "P"
+        },
+        "stock": null,
+        "available": true,
+        "visible": true,
+        "price_cents": 7990,
+        "compare_at_cents": null,
+        "has_promotional_price": false,
+        "promotional_price": null,
+        "discount_percentage": null,
+        "sku": null,
+        "image_id": 1285074403,
+        "image_url": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/camisa-listra-1-424a9069e0d725449117907852765260-1024-1024.webp",
+        "installments": {
+          "Nuvem Pago": {
+            "1": {
+              "installment_value": 79.9,
+              "installment_value_cents": 7990,
+              "interest": 0,
+              "total_value": 79.9,
+              "without_interests": true,
+              "collector_is_third_party": false
+            },
+            "2": {
+              "installment_value": 46.6,
+              "installment_value_cents": 4660,
+              "interest": 0.1665,
+              "total_value": 93.2,
+              "without_interests": false,
+              "collector_is_third_party": false
+            }
+          }
+        }
+      },
+      {
+        "nuvemshop_variant_id": 1608889773,
+        "options": {
+          "Cor": "Azul",
+          "Tamanho": "M"
+        },
+        "stock": null,
+        "available": true,
+        "visible": true,
+        "price_cents": 7990,
+        "compare_at_cents": null,
+        "has_promotional_price": false,
+        "promotional_price": null,
+        "discount_percentage": null,
+        "sku": null,
+        "image_id": 1285074403,
+        "image_url": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/camisa-listra-1-424a9069e0d725449117907852765260-1024-1024.webp",
+        "installments": {
+          "Nuvem Pago": {
+            "1": {
+              "installment_value": 79.9,
+              "installment_value_cents": 7990,
+              "interest": 0,
+              "total_value": 79.9,
+              "without_interests": true,
+              "collector_is_third_party": false
+            },
+            "2": {
+              "installment_value": 46.6,
+              "installment_value_cents": 4660,
+              "interest": 0.1665,
+              "total_value": 93.2,
+              "without_interests": false,
+              "collector_is_third_party": false
+            }
+          }
+        }
+      },
+      {
+        "nuvemshop_variant_id": 1608889774,
+        "options": {
+          "Cor": "Azul",
+          "Tamanho": "G"
+        },
+        "stock": null,
+        "available": true,
+        "visible": true,
+        "price_cents": 7990,
+        "compare_at_cents": null,
+        "has_promotional_price": false,
+        "promotional_price": null,
+        "discount_percentage": null,
+        "sku": null,
+        "image_id": 1285074403,
+        "image_url": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/camisa-listra-1-424a9069e0d725449117907852765260-1024-1024.webp",
+        "installments": {
+          "Nuvem Pago": {
+            "1": {
+              "installment_value": 79.9,
+              "installment_value_cents": 7990,
+              "interest": 0,
+              "total_value": 79.9,
+              "without_interests": true,
+              "collector_is_third_party": false
+            },
+            "2": {
+              "installment_value": 46.6,
+              "installment_value_cents": 4660,
+              "interest": 0.1665,
+              "total_value": 93.2,
+              "without_interests": false,
+              "collector_is_third_party": false
+            }
+          }
+        }
+      },
+      {
+        "nuvemshop_variant_id": 1608889775,
+        "options": {
+          "Cor": "Rosa",
+          "Tamanho": "P"
+        },
+        "stock": null,
+        "available": true,
+        "visible": true,
+        "price_cents": 7990,
+        "compare_at_cents": null,
+        "has_promotional_price": false,
+        "promotional_price": null,
+        "discount_percentage": null,
+        "sku": null,
+        "image_id": 1285074403,
+        "image_url": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/camisa-listra-1-424a9069e0d725449117907852765260-1024-1024.webp",
+        "installments": {
+          "Nuvem Pago": {
+            "1": {
+              "installment_value": 79.9,
+              "installment_value_cents": 7990,
+              "interest": 0,
+              "total_value": 79.9,
+              "without_interests": true,
+              "collector_is_third_party": false
+            },
+            "2": {
+              "installment_value": 46.6,
+              "installment_value_cents": 4660,
+              "interest": 0.1665,
+              "total_value": 93.2,
+              "without_interests": false,
+              "collector_is_third_party": false
+            }
+          }
+        }
+      },
+      {
+        "nuvemshop_variant_id": 1608889776,
+        "options": {
+          "Cor": "Rosa",
+          "Tamanho": "M"
+        },
+        "stock": null,
+        "available": true,
+        "visible": true,
+        "price_cents": 7990,
+        "compare_at_cents": null,
+        "has_promotional_price": false,
+        "promotional_price": null,
+        "discount_percentage": null,
+        "sku": null,
+        "image_id": 1285074403,
+        "image_url": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/camisa-listra-1-424a9069e0d725449117907852765260-1024-1024.webp",
+        "installments": {
+          "Nuvem Pago": {
+            "1": {
+              "installment_value": 79.9,
+              "installment_value_cents": 7990,
+              "interest": 0,
+              "total_value": 79.9,
+              "without_interests": true,
+              "collector_is_third_party": false
+            },
+            "2": {
+              "installment_value": 46.6,
+              "installment_value_cents": 4660,
+              "interest": 0.1665,
+              "total_value": 93.2,
+              "without_interests": false,
+              "collector_is_third_party": false
+            }
+          }
+        }
+      },
+      {
+        "nuvemshop_variant_id": 1608889777,
+        "options": {
+          "Cor": "Rosa",
+          "Tamanho": "G"
+        },
+        "stock": null,
+        "available": true,
+        "visible": true,
+        "price_cents": 7990,
+        "compare_at_cents": null,
+        "has_promotional_price": false,
+        "promotional_price": null,
+        "discount_percentage": null,
+        "sku": null,
+        "image_id": 1285074403,
+        "image_url": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/camisa-listra-1-424a9069e0d725449117907852765260-1024-1024.webp",
+        "installments": {
+          "Nuvem Pago": {
+            "1": {
+              "installment_value": 79.9,
+              "installment_value_cents": 7990,
+              "interest": 0,
+              "total_value": 79.9,
+              "without_interests": true,
+              "collector_is_third_party": false
+            },
+            "2": {
+              "installment_value": 46.6,
+              "installment_value_cents": 4660,
+              "interest": 0.1665,
+              "total_value": 93.2,
+              "without_interests": false,
+              "collector_is_third_party": false
+            }
+          }
+        }
+      }
+    ],
+    "benefits_texts": [
+      "Seu texto aqui",
+      "Seu texto aqui"
+    ]
+  },
+  {
+    "nuvemshop_product_id": 370958897,
+    "name": "Bata Bali",
+    "url": "https://useroma2.lojavirtualnuvem.com.br/produtos/bata-bali-qezxr/",
+    "slug_source": "bata-bali-qezxr",
+    "tags": [],
+    "breadcrumbs": [
+      "Início",
+      "Produtos",
+      "Bata Bali"
+    ],
+    "ld_description": "Bata confeccionada em tecido leve e fresquinho, com estampa de poá em tons de marrom e branco. O modelo delicado e soltinho garante conforto e movimento, per...",
+    "weight_kg": 0.3,
+    "ld_inventory": 6,
+    "ld_availability": "http://schema.org/InStock",
+    "price_display": "R$59,90",
+    "compare_display": "",
+    "variant_groups": [],
+    "description": [
+      {
+        "type": "p",
+        "text": "Bata confeccionada em tecido leve e fresquinho, com estampa de poá em tons de marrom e branco. O modelo delicado e soltinho garante conforto e movimento, perfeita para combinar com shorts, calças ou saias em looks leves e estilosos.",
+        "html": "Bata confeccionada em tecido leve e fresquinho, com estampa de poá em tons de <strong>marrom e branco</strong>. O modelo delicado e soltinho garante conforto e movimento, perfeita para combinar com shorts, calças ou saias em looks leves e estilosos."
+      }
+    ],
+    "gallery": [
+      {
+        "base": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/bata-poa-93de5c91b1d25142a817907859459835",
+        "largest": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/bata-poa-93de5c91b1d25142a817907859459835-1024-1024.webp",
+        "widths": [
+          50,
+          100,
+          240,
+          320,
+          480,
+          640,
+          1024,
+          1920,
+          2560,
+          3840
+        ],
+        "alt": "Bata Bali",
+        "width": 4284,
+        "height": 5712
+      },
+      {
+        "base": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/bata-poa-2-d667da60d3b5b4c77417907859460303",
+        "largest": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/bata-poa-2-d667da60d3b5b4c77417907859460303-1024-1024.webp",
+        "widths": [
+          50,
+          100,
+          240,
+          320,
+          480,
+          640,
+          1024,
+          1920,
+          2560,
+          3840
+        ],
+        "alt": "Bata Bali - comprar online",
+        "width": 4284,
+        "height": 5712
+      }
+    ],
+    "variants": [
+      {
+        "nuvemshop_variant_id": 1608894236,
+        "options": {},
+        "stock": 6,
+        "available": true,
+        "visible": true,
+        "price_cents": 5990,
+        "compare_at_cents": null,
+        "has_promotional_price": false,
+        "promotional_price": null,
+        "discount_percentage": null,
+        "sku": null,
+        "image_id": 1285084007,
+        "image_url": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/bata-poa-93de5c91b1d25142a817907859459835-1024-1024.webp",
+        "installments": {
+          "Nuvem Pago": {
+            "1": {
+              "installment_value": 59.9,
+              "installment_value_cents": 5990,
+              "interest": 0,
+              "total_value": 59.9,
+              "without_interests": true,
+              "collector_is_third_party": false
+            }
+          }
+        }
+      }
+    ],
+    "benefits_texts": [
+      "Seu texto aqui",
+      "Seu texto aqui"
+    ]
+  },
+  {
+    "nuvemshop_product_id": 370959867,
+    "name": "Bata Peplum Renda",
+    "url": "https://useroma2.lojavirtualnuvem.com.br/produtos/bata-peplum-renda-pehvz/",
+    "slug_source": "bata-peplum-renda-pehvz",
+    "tags": [],
+    "breadcrumbs": [
+      "Início",
+      "Produtos",
+      "Bata Peplum Renda"
+    ],
+    "ld_description": "Bata em renda branca com detalhes delicados e acabamento sofisticado. Leve, fresca e cheia de charme, perfeita para compor looks românticos e elegantes com s...",
+    "weight_kg": 0.3,
+    "ld_inventory": 6,
+    "ld_availability": "http://schema.org/InStock",
+    "price_display": "R$89,90",
+    "compare_display": "",
+    "variant_groups": [],
+    "description": [
+      {
+        "type": "p",
+        "text": "Bata em renda branca com detalhes delicados e acabamento sofisticado. Leve, fresca e cheia de charme, perfeita para compor looks românticos e elegantes com shorts, saias ou jeans.",
+        "html": "Bata em renda branca com detalhes delicados e acabamento sofisticado. Leve, fresca e cheia de charme, perfeita para compor looks românticos e elegantes com shorts, saias ou jeans."
+      }
+    ],
+    "gallery": [
+      {
+        "base": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/bata-branca-1-edae56ea422b465ff317907862262054",
+        "largest": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/bata-branca-1-edae56ea422b465ff317907862262054-1024-1024.webp",
+        "widths": [
+          50,
+          100,
+          240,
+          320,
+          480,
+          640,
+          1024,
+          1920,
+          2560,
+          3840
+        ],
+        "alt": "Bata Peplum Renda",
+        "width": 4284,
+        "height": 5712
+      },
+      {
+        "base": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/bata-branca-2-54f51f6db3f1f322fc17907862265337",
+        "largest": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/bata-branca-2-54f51f6db3f1f322fc17907862265337-1024-1024.webp",
+        "widths": [
+          50,
+          100,
+          240,
+          320,
+          480,
+          640,
+          1024,
+          1920,
+          2560,
+          3840
+        ],
+        "alt": "Bata Peplum Renda - comprar online",
+        "width": 4284,
+        "height": 5712
+      },
+      {
+        "base": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/bata-branca-3-33ac9bd9e71dc1510717907862289027",
+        "largest": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/bata-branca-3-33ac9bd9e71dc1510717907862289027-1024-1024.webp",
+        "widths": [
+          50,
+          100,
+          240,
+          320,
+          480,
+          640,
+          1024,
+          1920,
+          2560,
+          3840
+        ],
+        "alt": "Bata Peplum Renda na internet",
+        "width": 4284,
+        "height": 5712
+      }
+    ],
+    "variants": [
+      {
+        "nuvemshop_variant_id": 1608898386,
+        "options": {},
+        "stock": 6,
+        "available": true,
+        "visible": true,
+        "price_cents": 8990,
+        "compare_at_cents": null,
+        "has_promotional_price": false,
+        "promotional_price": null,
+        "discount_percentage": null,
+        "sku": null,
+        "image_id": 1285087956,
+        "image_url": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/bata-branca-1-edae56ea422b465ff317907862262054-1024-1024.webp",
+        "installments": {
+          "Nuvem Pago": {
+            "1": {
+              "installment_value": 89.9,
+              "installment_value_cents": 8990,
+              "interest": 0,
+              "total_value": 89.9,
+              "without_interests": true,
+              "collector_is_third_party": false
+            },
+            "2": {
+              "installment_value": 52.43,
+              "installment_value_cents": 5243,
+              "interest": 0.1665,
+              "total_value": 104.87,
+              "without_interests": false,
+              "collector_is_third_party": false
+            }
+          }
+        }
+      }
+    ],
+    "benefits_texts": [
+      "Seu texto aqui",
+      "Seu texto aqui"
+    ]
+  },
+  {
+    "nuvemshop_product_id": 370961071,
+    "name": "Body Poá",
+    "url": "https://useroma2.lojavirtualnuvem.com.br/produtos/body-poa-wv9qi/",
+    "slug_source": "body-poa-wv9qi",
+    "tags": [],
+    "breadcrumbs": [
+      "Início",
+      "Produtos",
+      "Body Poá"
+    ],
+    "ld_description": "Body em suplex, forrado e confortável, com estampa clássica de poá. Modelagem que valoriza a silhueta e combina perfeitamente com jeans, shorts ou saias. 2 f...",
+    "weight_kg": 0.3,
+    "ld_inventory": 9,
+    "ld_availability": "http://schema.org/InStock",
+    "price_display": "R$49,90",
+    "compare_display": "",
+    "variant_groups": [
+      {
+        "index": 0,
+        "label": "Cor",
+        "options": [
+          "Branco",
+          "Marrom",
+          "Preto"
+        ]
+      }
+    ],
+    "description": [
+      {
+        "type": "p",
+        "text": "Body em suplex, forrado e confortável, com estampa clássica de poá. Modelagem que valoriza a silhueta e combina perfeitamente com jeans, shorts ou saias. 2 formas de uso conforme imagem.",
+        "html": "Body em suplex, <strong>forrado e confortável</strong>, com estampa clássica de poá. Modelagem que valoriza a silhueta e combina perfeitamente com jeans, shorts ou saias. 2 formas de uso conforme imagem."
+      }
+    ],
+    "gallery": [
+      {
+        "base": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/body-poa-1-bf93d3635fc1cf128817907864922862",
+        "largest": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/body-poa-1-bf93d3635fc1cf128817907864922862-1024-1024.webp",
+        "widths": [
+          50,
+          100,
+          240,
+          320,
+          480,
+          640,
+          1024,
+          1920,
+          2560,
+          3840
+        ],
+        "alt": "Body Poá",
+        "width": 4284,
+        "height": 5712
+      },
+      {
+        "base": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/body-poa-4-29fca35788f41f0cf417907864923877",
+        "largest": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/body-poa-4-29fca35788f41f0cf417907864923877-1024-1024.webp",
+        "widths": [
+          50,
+          100,
+          240,
+          320,
+          480,
+          640,
+          1024,
+          1920,
+          2560,
+          3840
+        ],
+        "alt": "Body Poá - comprar online",
+        "width": 4284,
+        "height": 5712
+      },
+      {
+        "base": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/body-poa-3-214a2b1293898c1dc117907864922272",
+        "largest": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/body-poa-3-214a2b1293898c1dc117907864922272-1024-1024.webp",
+        "widths": [
+          50,
+          100,
+          240,
+          320,
+          480,
+          640,
+          1024,
+          1920,
+          2560,
+          3840
+        ],
+        "alt": "Body Poá na internet",
+        "width": 4284,
+        "height": 5712
+      },
+      {
+        "base": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/body-poa-2-b5bbb6191691633be617907864922742",
+        "largest": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/body-poa-2-b5bbb6191691633be617907864922742-1024-1024.webp",
+        "widths": [
+          50,
+          100,
+          240,
+          320,
+          480,
+          640,
+          1024,
+          1920,
+          2560,
+          3840
+        ],
+        "alt": "Body Poá - Use Roma",
+        "width": 4284,
+        "height": 5712
+      }
+    ],
+    "variants": [
+      {
+        "nuvemshop_variant_id": 1608903020,
+        "options": {
+          "Cor": "Branco"
+        },
+        "stock": 3,
+        "available": true,
+        "visible": true,
+        "price_cents": 4990,
+        "compare_at_cents": null,
+        "has_promotional_price": false,
+        "promotional_price": null,
+        "discount_percentage": null,
+        "sku": null,
+        "image_id": 1285092027,
+        "image_url": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/body-poa-4-29fca35788f41f0cf417907864923877-1024-1024.webp",
+        "installments": {
+          "Nuvem Pago": {
+            "1": {
+              "installment_value": 49.9,
+              "installment_value_cents": 4990,
+              "interest": 0,
+              "total_value": 49.9,
+              "without_interests": true,
+              "collector_is_third_party": false
+            }
+          }
+        }
+      },
+      {
+        "nuvemshop_variant_id": 1608903021,
+        "options": {
+          "Cor": "Marrom"
+        },
+        "stock": 3,
+        "available": true,
+        "visible": true,
+        "price_cents": 4990,
+        "compare_at_cents": null,
+        "has_promotional_price": false,
+        "promotional_price": null,
+        "discount_percentage": null,
+        "sku": null,
+        "image_id": 1285092024,
+        "image_url": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/body-poa-2-b5bbb6191691633be617907864922742-1024-1024.webp",
+        "installments": {
+          "Nuvem Pago": {
+            "1": {
+              "installment_value": 49.9,
+              "installment_value_cents": 4990,
+              "interest": 0,
+              "total_value": 49.9,
+              "without_interests": true,
+              "collector_is_third_party": false
+            }
+          }
+        }
+      },
+      {
+        "nuvemshop_variant_id": 1608903022,
+        "options": {
+          "Cor": "Preto"
+        },
+        "stock": 3,
+        "available": true,
+        "visible": true,
+        "price_cents": 4990,
+        "compare_at_cents": null,
+        "has_promotional_price": false,
+        "promotional_price": null,
+        "discount_percentage": null,
+        "sku": null,
+        "image_id": 1285092021,
+        "image_url": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/body-poa-3-214a2b1293898c1dc117907864922272-1024-1024.webp",
+        "installments": {
+          "Nuvem Pago": {
+            "1": {
+              "installment_value": 49.9,
+              "installment_value_cents": 4990,
+              "interest": 0,
+              "total_value": 49.9,
+              "without_interests": true,
+              "collector_is_third_party": false
+            }
+          }
+        }
+      }
+    ],
+    "benefits_texts": [
+      "Seu texto aqui",
+      "Seu texto aqui"
+    ]
+  },
+  {
+    "nuvemshop_product_id": 370962669,
+    "name": "Body Viena",
+    "url": "https://useroma2.lojavirtualnuvem.com.br/produtos/body-viena-1gu8y/",
+    "slug_source": "body-viena-1gu8y",
+    "tags": [],
+    "breadcrumbs": [
+      "Início",
+      "Produtos",
+      "Body Viena"
+    ],
+    "ld_description": "Body em tule leve e transparente, com modelagem ombro a ombro e franzido que valoriza o corpo. Uma peça elegante e versátil, perfeita para combinar com jeans...",
+    "weight_kg": 0.3,
+    "ld_inventory": 12,
+    "ld_availability": "http://schema.org/InStock",
+    "price_display": "R$59,90",
+    "compare_display": "",
+    "variant_groups": [
+      {
+        "index": 0,
+        "label": "Cor",
+        "options": [
+          "Branco",
+          "Amarelo",
+          "Preto",
+          "Rosa"
+        ]
+      }
+    ],
+    "description": [
+      {
+        "type": "p",
+        "text": "Body em tule leve e transparente, com modelagem ombro a ombro e franzido que valoriza o corpo. Uma peça elegante e versátil, perfeita para combinar com jeans, shorts ou saias.",
+        "html": "Body em tule leve e transparente, com modelagem ombro a ombro e franzido que valoriza o corpo. Uma peça elegante e versátil, perfeita para combinar com jeans, shorts ou saias."
+      }
+    ],
+    "gallery": [
+      {
+        "base": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/body-ama-ed1e13f3cfa5fc81d717907869280717",
+        "largest": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/body-ama-ed1e13f3cfa5fc81d717907869280717-1024-1024.webp",
+        "widths": [
+          50,
+          100,
+          240,
+          320,
+          480,
+          640,
+          1024,
+          1920,
+          2560,
+          3840
+        ],
+        "alt": "Body Viena",
+        "width": 4284,
+        "height": 5712
+      },
+      {
+        "base": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/body-pre-fed8a6fcff27be960717907868884257",
+        "largest": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/body-pre-fed8a6fcff27be960717907868884257-1024-1024.webp",
+        "widths": [
+          50,
+          100,
+          240,
+          320,
+          480,
+          640,
+          1024,
+          1920,
+          2560,
+          3840
+        ],
+        "alt": "Body Viena - comprar online",
+        "width": 4284,
+        "height": 5712
+      },
+      {
+        "base": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/body-br-da46174c49fb06a36117907869292374",
+        "largest": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/body-br-da46174c49fb06a36117907869292374-1024-1024.webp",
+        "widths": [
+          50,
+          100,
+          240,
+          320,
+          480,
+          640,
+          1024,
+          1920,
+          2560,
+          3840
+        ],
+        "alt": "Body Viena na internet",
+        "width": 4284,
+        "height": 5712
+      },
+      {
+        "base": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/body-rosa-bb0580be20d18c5c7617907869409559",
+        "largest": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/body-rosa-bb0580be20d18c5c7617907869409559-1024-1024.webp",
+        "widths": [
+          50,
+          100,
+          240,
+          320,
+          480,
+          640,
+          1024,
+          1920,
+          2560,
+          3840
+        ],
+        "alt": "Body Viena - Use Roma",
+        "width": 4284,
+        "height": 5712
+      }
+    ],
+    "variants": [
+      {
+        "nuvemshop_variant_id": 1608908880,
+        "options": {
+          "Cor": "Branco"
+        },
+        "stock": 3,
+        "available": true,
+        "visible": true,
+        "price_cents": 5990,
+        "compare_at_cents": null,
+        "has_promotional_price": false,
+        "promotional_price": null,
+        "discount_percentage": null,
+        "sku": null,
+        "image_id": 1285099528,
+        "image_url": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/body-br-da46174c49fb06a36117907869292374-1024-1024.webp",
+        "installments": {
+          "Nuvem Pago": {
+            "1": {
+              "installment_value": 59.9,
+              "installment_value_cents": 5990,
+              "interest": 0,
+              "total_value": 59.9,
+              "without_interests": true,
+              "collector_is_third_party": false
+            }
+          }
+        }
+      },
+      {
+        "nuvemshop_variant_id": 1608908881,
+        "options": {
+          "Cor": "Amarelo"
+        },
+        "stock": 3,
+        "available": true,
+        "visible": true,
+        "price_cents": 5990,
+        "compare_at_cents": null,
+        "has_promotional_price": false,
+        "promotional_price": null,
+        "discount_percentage": null,
+        "sku": null,
+        "image_id": 1285099507,
+        "image_url": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/body-ama-ed1e13f3cfa5fc81d717907869280717-1024-1024.webp",
+        "installments": {
+          "Nuvem Pago": {
+            "1": {
+              "installment_value": 59.9,
+              "installment_value_cents": 5990,
+              "interest": 0,
+              "total_value": 59.9,
+              "without_interests": true,
+              "collector_is_third_party": false
+            }
+          }
+        }
+      },
+      {
+        "nuvemshop_variant_id": 1608908882,
+        "options": {
+          "Cor": "Preto"
+        },
+        "stock": 3,
+        "available": true,
+        "visible": true,
+        "price_cents": 5990,
+        "compare_at_cents": null,
+        "has_promotional_price": false,
+        "promotional_price": null,
+        "discount_percentage": null,
+        "sku": null,
+        "image_id": 1285098812,
+        "image_url": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/body-pre-fed8a6fcff27be960717907868884257-1024-1024.webp",
+        "installments": {
+          "Nuvem Pago": {
+            "1": {
+              "installment_value": 59.9,
+              "installment_value_cents": 5990,
+              "interest": 0,
+              "total_value": 59.9,
+              "without_interests": true,
+              "collector_is_third_party": false
+            }
+          }
+        }
+      },
+      {
+        "nuvemshop_variant_id": 1608908883,
+        "options": {
+          "Cor": "Rosa"
+        },
+        "stock": 3,
+        "available": true,
+        "visible": true,
+        "price_cents": 5990,
+        "compare_at_cents": null,
+        "has_promotional_price": false,
+        "promotional_price": null,
+        "discount_percentage": null,
+        "sku": null,
+        "image_id": 1285099734,
+        "image_url": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/body-rosa-bb0580be20d18c5c7617907869409559-1024-1024.webp",
+        "installments": {
+          "Nuvem Pago": {
+            "1": {
+              "installment_value": 59.9,
+              "installment_value_cents": 5990,
+              "interest": 0,
+              "total_value": 59.9,
+              "without_interests": true,
+              "collector_is_third_party": false
+            }
+          }
+        }
+      }
+    ],
+    "benefits_texts": [
+      "Seu texto aqui",
+      "Seu texto aqui"
+    ]
+  },
+  {
+    "nuvemshop_product_id": 370963924,
+    "name": "Calça Balloon Sarja",
+    "url": "https://useroma2.lojavirtualnuvem.com.br/produtos/calca-balloon-sarja-oozav/",
+    "slug_source": "calca-balloon-sarja-oozav",
+    "tags": [],
+    "breadcrumbs": [
+      "Início",
+      "Produtos",
+      "Calça Balloon Sarja"
+    ],
+    "ld_description": "Calça de sarja com modelagem balloon, cintura confortável e caimento soltinho. Versátil e moderna, perfeita para criar looks casuais e estilosos.",
+    "weight_kg": 0.7,
+    "ld_inventory": 8,
+    "ld_availability": "http://schema.org/InStock",
+    "price_display": "R$139,90",
+    "compare_display": "",
+    "variant_groups": [
+      {
+        "index": 0,
+        "label": "Tamanho",
+        "options": [
+          "P",
+          "M",
+          "G"
+        ]
+      }
+    ],
+    "description": [
+      {
+        "type": "p",
+        "text": "Calça de sarja com modelagem balloon, cintura confortável e caimento soltinho. Versátil e moderna, perfeita para criar looks casuais e estilosos.",
+        "html": "Calça de sarja com modelagem balloon, cintura confortável e caimento soltinho. Versátil e moderna, perfeita para criar looks casuais e estilosos."
+      }
+    ],
+    "gallery": [
+      {
+        "base": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/calca-1-0c297c8c7f64b9df6a17907871772913",
+        "largest": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/calca-1-0c297c8c7f64b9df6a17907871772913-1024-1024.webp",
+        "widths": [
+          50,
+          100,
+          240,
+          320,
+          480,
+          640,
+          1024,
+          1920,
+          2560,
+          3840
+        ],
+        "alt": "Calça Balloon Sarja",
+        "width": 4284,
+        "height": 5712
+      },
+      {
+        "base": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/calca-3-b2718576906cf3098817907873097388",
+        "largest": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/calca-3-b2718576906cf3098817907873097388-1024-1024.webp",
+        "widths": [
+          50,
+          100,
+          240,
+          320,
+          480,
+          640,
+          1024,
+          1920,
+          2560,
+          3840
+        ],
+        "alt": "Calça Balloon Sarja - comprar online",
+        "width": 4280,
+        "height": 3271
+      },
+      {
+        "base": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/calca-2-d2c17695788d0f1ac017907871773253",
+        "largest": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/calca-2-d2c17695788d0f1ac017907871773253-1024-1024.webp",
+        "widths": [
+          50,
+          100,
+          240,
+          320,
+          480,
+          640,
+          1024,
+          1920,
+          2560,
+          3840
+        ],
+        "alt": "Calça Balloon Sarja na internet",
+        "width": 4284,
+        "height": 5712
+      }
+    ],
+    "variants": [
+      {
+        "nuvemshop_variant_id": 1608913352,
+        "options": {
+          "Tamanho": "P"
+        },
+        "stock": 3,
+        "available": true,
+        "visible": true,
+        "price_cents": 13990,
+        "compare_at_cents": null,
+        "has_promotional_price": false,
+        "promotional_price": null,
+        "discount_percentage": null,
+        "sku": null,
+        "image_id": 1285104179,
+        "image_url": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/calca-1-0c297c8c7f64b9df6a17907871772913-1024-1024.webp",
+        "installments": {
+          "Nuvem Pago": {
+            "1": {
+              "installment_value": 139.9,
+              "installment_value_cents": 13990,
+              "interest": 0,
+              "total_value": 139.9,
+              "without_interests": true,
+              "collector_is_third_party": false
+            },
+            "2": {
+              "installment_value": 81.6,
+              "installment_value_cents": 8160,
+              "interest": 0.1665,
+              "total_value": 163.19,
+              "without_interests": false,
+              "collector_is_third_party": false
+            },
+            "3": {
+              "installment_value": 54.68,
+              "installment_value_cents": 5468,
+              "interest": 0.1726,
+              "total_value": 164.05,
+              "without_interests": false,
+              "collector_is_third_party": false
+            }
+          }
+        }
+      },
+      {
+        "nuvemshop_variant_id": 1608913353,
+        "options": {
+          "Tamanho": "M"
+        },
+        "stock": 3,
+        "available": true,
+        "visible": true,
+        "price_cents": 13990,
+        "compare_at_cents": null,
+        "has_promotional_price": false,
+        "promotional_price": null,
+        "discount_percentage": null,
+        "sku": null,
+        "image_id": 1285104179,
+        "image_url": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/calca-1-0c297c8c7f64b9df6a17907871772913-1024-1024.webp",
+        "installments": {
+          "Nuvem Pago": {
+            "1": {
+              "installment_value": 139.9,
+              "installment_value_cents": 13990,
+              "interest": 0,
+              "total_value": 139.9,
+              "without_interests": true,
+              "collector_is_third_party": false
+            },
+            "2": {
+              "installment_value": 81.6,
+              "installment_value_cents": 8160,
+              "interest": 0.1665,
+              "total_value": 163.19,
+              "without_interests": false,
+              "collector_is_third_party": false
+            },
+            "3": {
+              "installment_value": 54.68,
+              "installment_value_cents": 5468,
+              "interest": 0.1726,
+              "total_value": 164.05,
+              "without_interests": false,
+              "collector_is_third_party": false
+            }
+          }
+        }
+      },
+      {
+        "nuvemshop_variant_id": 1608913354,
+        "options": {
+          "Tamanho": "G"
+        },
+        "stock": 2,
+        "available": true,
+        "visible": true,
+        "price_cents": 13990,
+        "compare_at_cents": null,
+        "has_promotional_price": false,
+        "promotional_price": null,
+        "discount_percentage": null,
+        "sku": null,
+        "image_id": 1285104179,
+        "image_url": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/calca-1-0c297c8c7f64b9df6a17907871772913-1024-1024.webp",
+        "installments": {
+          "Nuvem Pago": {
+            "1": {
+              "installment_value": 139.9,
+              "installment_value_cents": 13990,
+              "interest": 0,
+              "total_value": 139.9,
+              "without_interests": true,
+              "collector_is_third_party": false
+            },
+            "2": {
+              "installment_value": 81.6,
+              "installment_value_cents": 8160,
+              "interest": 0.1665,
+              "total_value": 163.19,
+              "without_interests": false,
+              "collector_is_third_party": false
+            },
+            "3": {
+              "installment_value": 54.68,
+              "installment_value_cents": 5468,
+              "interest": 0.1726,
+              "total_value": 164.05,
+              "without_interests": false,
+              "collector_is_third_party": false
+            }
+          }
+        }
+      }
+    ],
+    "benefits_texts": [
+      "Seu texto aqui",
+      "Seu texto aqui"
+    ]
+  },
+  {
+    "nuvemshop_product_id": 371072822,
+    "name": "Blusa Curta Manga Longa Bordada",
+    "url": "https://useroma2.lojavirtualnuvem.com.br/produtos/blusa-curta-manga-longa-bordada-12rpt/",
+    "slug_source": "blusa-curta-manga-longa-bordada-12rpt",
+    "tags": [],
+    "breadcrumbs": [
+      "Início",
+      "Produtos",
+      "Blusa Curta Manga Longa Bordada"
+    ],
+    "ld_description": "Blusa Curta Manga Longa Bordada. Uma blusa diferente de qualquer outra, super fluida, bordada e perfeita para o verão!",
+    "weight_kg": 0.3,
+    "ld_inventory": 25,
+    "ld_availability": "http://schema.org/InStock",
+    "price_display": "R$89,90",
+    "compare_display": "",
+    "variant_groups": [
+      {
+        "index": 0,
+        "label": "Cor",
+        "options": [
+          "Amarelo",
+          "Marrom",
+          "Caramelo"
+        ]
+      },
+      {
+        "index": 1,
+        "label": "Tamanho",
+        "options": [
+          "P",
+          "M",
+          "G"
+        ]
+      }
+    ],
+    "description": [
+      {
+        "type": "p",
+        "text": "Blusa Curta Manga Longa Bordada.",
+        "html": "Blusa Curta Manga Longa Bordada."
+      },
+      {
+        "type": "p",
+        "text": "Uma blusa diferente de qualquer outra, super fluida, bordada e perfeita para o verão!",
+        "html": "Uma blusa diferente de qualquer outra, super fluida, bordada e perfeita para o verão!"
+      }
+    ],
+    "gallery": [
+      {
+        "base": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/cro5-a5728cf190c3a8232a17908065123085",
+        "largest": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/cro5-a5728cf190c3a8232a17908065123085-1024-1024.webp",
+        "widths": [
+          50,
+          100,
+          240,
+          320,
+          480,
+          640,
+          1024,
+          1920,
+          2560,
+          3840
+        ],
+        "alt": "Blusa Curta Manga Longa Bordada",
+        "width": 4284,
+        "height": 5712
+      },
+      {
+        "base": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/cro4-184c0d516654a5eaa717908065108189",
+        "largest": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/cro4-184c0d516654a5eaa717908065108189-1024-1024.webp",
+        "widths": [
+          50,
+          100,
+          240,
+          320,
+          480,
+          640,
+          1024,
+          1920,
+          2560,
+          3840
+        ],
+        "alt": "Blusa Curta Manga Longa Bordada - comprar online",
+        "width": 4284,
+        "height": 5712
+      },
+      {
+        "base": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/cro3-9a81e85e9bfcb6fbb617908065119787",
+        "largest": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/cro3-9a81e85e9bfcb6fbb617908065119787-1024-1024.webp",
+        "widths": [
+          50,
+          100,
+          240,
+          320,
+          480,
+          640,
+          1024,
+          1920,
+          2560,
+          3840
+        ],
+        "alt": "Blusa Curta Manga Longa Bordada na internet",
+        "width": 4284,
+        "height": 5712
+      },
+      {
+        "base": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/cro2-9210ccab39480c388817908065121489",
+        "largest": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/cro2-9210ccab39480c388817908065121489-1024-1024.webp",
+        "widths": [
+          50,
+          100,
+          240,
+          320,
+          480,
+          640,
+          1024,
+          1920,
+          2560,
+          3840
+        ],
+        "alt": "Blusa Curta Manga Longa Bordada - Use Roma",
+        "width": 4284,
+        "height": 5712
+      },
+      {
+        "base": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/cro-1-f57153c95cf3928b4e17908065121466",
+        "largest": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/cro-1-f57153c95cf3928b4e17908065121466-1024-1024.webp",
+        "widths": [
+          50,
+          100,
+          240,
+          320,
+          480,
+          640,
+          1024,
+          1920,
+          2560,
+          3840
+        ],
+        "alt": "Blusa Curta Manga Longa Bordada - loja online",
+        "width": 4284,
+        "height": 5712
+      }
+    ],
+    "variants": [
+      {
+        "nuvemshop_variant_id": 1609294890,
+        "options": {
+          "Cor": "Amarelo",
+          "Tamanho": "P"
+        },
+        "stock": 4,
+        "available": true,
+        "visible": true,
+        "price_cents": 8990,
+        "compare_at_cents": null,
+        "has_promotional_price": false,
+        "promotional_price": null,
+        "discount_percentage": null,
+        "sku": null,
+        "image_id": 1285481121,
+        "image_url": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/cro4-184c0d516654a5eaa717908065108189-1024-1024.webp",
+        "installments": {
+          "Nuvem Pago": {
+            "1": {
+              "installment_value": 89.9,
+              "installment_value_cents": 8990,
+              "interest": 0,
+              "total_value": 89.9,
+              "without_interests": true,
+              "collector_is_third_party": false
+            },
+            "2": {
+              "installment_value": 52.43,
+              "installment_value_cents": 5243,
+              "interest": 0.1665,
+              "total_value": 104.87,
+              "without_interests": false,
+              "collector_is_third_party": false
+            }
+          }
+        }
+      },
+      {
+        "nuvemshop_variant_id": 1609294892,
+        "options": {
+          "Cor": "Amarelo",
+          "Tamanho": "M"
+        },
+        "stock": 4,
+        "available": true,
+        "visible": true,
+        "price_cents": 8990,
+        "compare_at_cents": null,
+        "has_promotional_price": false,
+        "promotional_price": null,
+        "discount_percentage": null,
+        "sku": null,
+        "image_id": 1285481121,
+        "image_url": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/cro4-184c0d516654a5eaa717908065108189-1024-1024.webp",
+        "installments": {
+          "Nuvem Pago": {
+            "1": {
+              "installment_value": 89.9,
+              "installment_value_cents": 8990,
+              "interest": 0,
+              "total_value": 89.9,
+              "without_interests": true,
+              "collector_is_third_party": false
+            },
+            "2": {
+              "installment_value": 52.43,
+              "installment_value_cents": 5243,
+              "interest": 0.1665,
+              "total_value": 104.87,
+              "without_interests": false,
+              "collector_is_third_party": false
+            }
+          }
+        }
+      },
+      {
+        "nuvemshop_variant_id": 1609294893,
+        "options": {
+          "Cor": "Amarelo",
+          "Tamanho": "G"
+        },
+        "stock": 1,
+        "available": true,
+        "visible": true,
+        "price_cents": 8990,
+        "compare_at_cents": null,
+        "has_promotional_price": false,
+        "promotional_price": null,
+        "discount_percentage": null,
+        "sku": null,
+        "image_id": 1285481121,
+        "image_url": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/cro4-184c0d516654a5eaa717908065108189-1024-1024.webp",
+        "installments": {
+          "Nuvem Pago": {
+            "1": {
+              "installment_value": 89.9,
+              "installment_value_cents": 8990,
+              "interest": 0,
+              "total_value": 89.9,
+              "without_interests": true,
+              "collector_is_third_party": false
+            },
+            "2": {
+              "installment_value": 52.43,
+              "installment_value_cents": 5243,
+              "interest": 0.1665,
+              "total_value": 104.87,
+              "without_interests": false,
+              "collector_is_third_party": false
+            }
+          }
+        }
+      },
+      {
+        "nuvemshop_variant_id": 1609294894,
+        "options": {
+          "Cor": "Marrom",
+          "Tamanho": "P"
+        },
+        "stock": 4,
+        "available": true,
+        "visible": true,
+        "price_cents": 8990,
+        "compare_at_cents": null,
+        "has_promotional_price": false,
+        "promotional_price": null,
+        "discount_percentage": null,
+        "sku": null,
+        "image_id": 1285481121,
+        "image_url": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/cro4-184c0d516654a5eaa717908065108189-1024-1024.webp",
+        "installments": {
+          "Nuvem Pago": {
+            "1": {
+              "installment_value": 89.9,
+              "installment_value_cents": 8990,
+              "interest": 0,
+              "total_value": 89.9,
+              "without_interests": true,
+              "collector_is_third_party": false
+            },
+            "2": {
+              "installment_value": 52.43,
+              "installment_value_cents": 5243,
+              "interest": 0.1665,
+              "total_value": 104.87,
+              "without_interests": false,
+              "collector_is_third_party": false
+            }
+          }
+        }
+      },
+      {
+        "nuvemshop_variant_id": 1609294895,
+        "options": {
+          "Cor": "Marrom",
+          "Tamanho": "M"
+        },
+        "stock": 4,
+        "available": true,
+        "visible": true,
+        "price_cents": 8990,
+        "compare_at_cents": null,
+        "has_promotional_price": false,
+        "promotional_price": null,
+        "discount_percentage": null,
+        "sku": null,
+        "image_id": 1285481121,
+        "image_url": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/cro4-184c0d516654a5eaa717908065108189-1024-1024.webp",
+        "installments": {
+          "Nuvem Pago": {
+            "1": {
+              "installment_value": 89.9,
+              "installment_value_cents": 8990,
+              "interest": 0,
+              "total_value": 89.9,
+              "without_interests": true,
+              "collector_is_third_party": false
+            },
+            "2": {
+              "installment_value": 52.43,
+              "installment_value_cents": 5243,
+              "interest": 0.1665,
+              "total_value": 104.87,
+              "without_interests": false,
+              "collector_is_third_party": false
+            }
+          }
+        }
+      },
+      {
+        "nuvemshop_variant_id": 1609294896,
+        "options": {
+          "Cor": "Marrom",
+          "Tamanho": "G"
+        },
+        "stock": 0,
+        "available": false,
+        "visible": true,
+        "price_cents": 8990,
+        "compare_at_cents": null,
+        "has_promotional_price": false,
+        "promotional_price": null,
+        "discount_percentage": null,
+        "sku": null,
+        "image_id": 1285481121,
+        "image_url": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/cro4-184c0d516654a5eaa717908065108189-1024-1024.webp",
+        "installments": {
+          "Nuvem Pago": {
+            "1": {
+              "installment_value": 89.9,
+              "installment_value_cents": 8990,
+              "interest": 0,
+              "total_value": 89.9,
+              "without_interests": true,
+              "collector_is_third_party": false
+            },
+            "2": {
+              "installment_value": 52.43,
+              "installment_value_cents": 5243,
+              "interest": 0.1665,
+              "total_value": 104.87,
+              "without_interests": false,
+              "collector_is_third_party": false
+            }
+          }
+        }
+      },
+      {
+        "nuvemshop_variant_id": 1609294898,
+        "options": {
+          "Cor": "Caramelo",
+          "Tamanho": "P"
+        },
+        "stock": 4,
+        "available": true,
+        "visible": true,
+        "price_cents": 8990,
+        "compare_at_cents": null,
+        "has_promotional_price": false,
+        "promotional_price": null,
+        "discount_percentage": null,
+        "sku": null,
+        "image_id": 1285481121,
+        "image_url": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/cro4-184c0d516654a5eaa717908065108189-1024-1024.webp",
+        "installments": {
+          "Nuvem Pago": {
+            "1": {
+              "installment_value": 89.9,
+              "installment_value_cents": 8990,
+              "interest": 0,
+              "total_value": 89.9,
+              "without_interests": true,
+              "collector_is_third_party": false
+            },
+            "2": {
+              "installment_value": 52.43,
+              "installment_value_cents": 5243,
+              "interest": 0.1665,
+              "total_value": 104.87,
+              "without_interests": false,
+              "collector_is_third_party": false
+            }
+          }
+        }
+      },
+      {
+        "nuvemshop_variant_id": 1609294899,
+        "options": {
+          "Cor": "Caramelo",
+          "Tamanho": "M"
+        },
+        "stock": 4,
+        "available": true,
+        "visible": true,
+        "price_cents": 8990,
+        "compare_at_cents": null,
+        "has_promotional_price": false,
+        "promotional_price": null,
+        "discount_percentage": null,
+        "sku": null,
+        "image_id": 1285481121,
+        "image_url": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/cro4-184c0d516654a5eaa717908065108189-1024-1024.webp",
+        "installments": {
+          "Nuvem Pago": {
+            "1": {
+              "installment_value": 89.9,
+              "installment_value_cents": 8990,
+              "interest": 0,
+              "total_value": 89.9,
+              "without_interests": true,
+              "collector_is_third_party": false
+            },
+            "2": {
+              "installment_value": 52.43,
+              "installment_value_cents": 5243,
+              "interest": 0.1665,
+              "total_value": 104.87,
+              "without_interests": false,
+              "collector_is_third_party": false
+            }
+          }
+        }
+      },
+      {
+        "nuvemshop_variant_id": 1609294900,
+        "options": {
+          "Cor": "Caramelo",
+          "Tamanho": "G"
+        },
+        "stock": 0,
+        "available": false,
+        "visible": true,
+        "price_cents": 8990,
+        "compare_at_cents": null,
+        "has_promotional_price": false,
+        "promotional_price": null,
+        "discount_percentage": null,
+        "sku": null,
+        "image_id": 1285481121,
+        "image_url": "https://dcdn-us.mitiendanube.com/stores/008/313/986/products/cro4-184c0d516654a5eaa717908065108189-1024-1024.webp",
+        "installments": {
+          "Nuvem Pago": {
+            "1": {
+              "installment_value": 89.9,
+              "installment_value_cents": 8990,
+              "interest": 0,
+              "total_value": 89.9,
+              "without_interests": true,
+              "collector_is_third_party": false
+            },
+            "2": {
+              "installment_value": 52.43,
+              "installment_value_cents": 5243,
+              "interest": 0.1665,
+              "total_value": 104.87,
+              "without_interests": false,
+              "collector_is_third_party": false
+            }
+          }
+        }
+      }
+    ],
+    "benefits_texts": [
+      "Seu texto aqui",
+      "Seu texto aqui"
+    ]
+  }
+]

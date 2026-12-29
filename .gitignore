@@ -1,0 +1,10 @@
+# Originais em alta resolução (125 MB): ficam só no computador, não vão para o site
+_originais/
+
+# Sistema e ferramentas
+node_modules/
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log
+.claude/settings.local.json

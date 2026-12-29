@@ -1,0 +1,29 @@
+<header class="site-header">
+  <div class="container site-header__bar">
+    <div class="site-header__start">
+      <button class="icon-btn hide-lg" type="button" data-menu-open aria-haspopup="dialog" aria-controls="menu-drawer" aria-label="Abrir menu"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button>
+      <nav class="nav-primary" aria-label="Principal">
+        <ul class="nav-primary__list" role="list">
+          <li><a class="nav-primary__link" href="catalogo.html">Coleção</a></li>
+          <li><a class="nav-primary__link" href="catalogo.html?categoria=bodies">Bodies</a></li>
+          <li><a class="nav-primary__link" href="catalogo.html?categoria=batas-e-blusas">Batas e blusas</a></li>
+          <li><a class="nav-primary__link" href="catalogo.html?categoria=camisas">Camisas</a></li>
+          <li><a class="nav-primary__link" href="catalogo.html?categoria=calcas">Calças</a></li>
+        </ul>
+      </nav>
+    </div>
+    <a class="site-header__logo" href="index.html">
+      <img src="assets/logo/use-roma-logo-160.webp" srcset="assets/logo/use-roma-logo-160.webp 160w, assets/logo/use-roma-logo-320.webp 320w" sizes="56px" width="160" height="160" alt="Use Roma — página inicial" decoding="async">
+    </a>
+    <div class="site-header__end">
+      <button class="search-trigger" type="button" data-search-open aria-haspopup="dialog" aria-controls="search-dialog" aria-label="Buscar peças">
+        <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+        <span class="search-trigger__label">Buscar peças</span>
+        <kbd class="search-trigger__kbd" aria-hidden="true">/</kbd>
+      </button>
+      <a class="icon-btn hide-sm" href="conta.html" aria-label="Minha conta"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg></a>
+      <a class="icon-btn" href="favoritos.html" data-fav-link aria-label="Favoritos"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg><span class="badge-count" data-fav-count hidden>0</span></a>
+      <button class="icon-btn" type="button" data-cart-open data-cart-label aria-haspopup="dialog" aria-controls="cart-drawer" aria-label="Sacola"><svg class="icon" aria-hidden="true"><use href="#i-bag"/></svg><span class="badge-count" data-cart-count hidden>0</span></button>
+    </div>
+  </div>
+</header>

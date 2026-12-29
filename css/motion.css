@@ -1,0 +1,292 @@
+/*!
+ * Use Roma — movimento
+ * Princípios: animar só transform/opacity/clip-path; nunca atrasar a compra;
+ * respeitar prefers-reduced-motion; tudo funciona sem JavaScript.
+ *
+ * Assinatura: "moeda Roma" — o logo circular entra como uma moeda cunhada,
+ * com borda dourada serrilhada, brilho metálico e pouso suave.
+ * Timeline (guia): 0–200 fundo neutro · 200–850 aproximação e rotação ·
+ * 850–1100 estabilização · 1100–1400 transição para o hero (limite 1,5 s).
+ */
+@layer motion {
+  /* ================================================================ */
+  /* Entrada da logo (somente home, 1ª visita da sessão)              */
+  /* ================================================================ */
+  .intro {
+    position: fixed;
+    inset: 0;
+    z-index: var(--z-intro);
+    display: grid;
+    place-items: center;
+    pointer-events: auto;
+    /* segurança sem JS: some sozinho */
+    animation: ur-intro-failsafe 1ms linear 2600ms forwards;
+  }
+  .intro__bg {
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(60% 50% at 50% 46%, color-mix(in srgb, var(--lilac) 22%, transparent), transparent 70%),
+      var(--ivory);
+  }
+  html.intro-seen .intro, html.no-intro .intro { display: none; }
+
+  .intro__stage {
+    position: relative;
+    width: clamp(150px, 36vmin, 300px);
+    aspect-ratio: 1;
+    perspective: 1100px;
+    perspective-origin: 50% 40%;
+  }
+  .intro__coin {
+    position: absolute;
+    inset: 0;
+    transform-style: preserve-3d;
+    animation: ur-coin-enter 900ms 200ms both;
+  }
+  .intro__face {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+  }
+  .intro__face--front { transform: translateZ(1px); }
+  .intro__face--back { transform: translateZ(-13px) rotateY(180deg); }
+  /* borda: discos empilhados alternando dourados = serrilha da moeda */
+  .intro__edge { position: absolute; inset: 0; transform-style: preserve-3d; }
+  .intro__edge i {
+    position: absolute;
+    inset: 0.6%;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, var(--gold-light), var(--gold) 45%, var(--gold-deep) 100%);
+    transform: translateZ(calc(var(--z) * -1px));
+  }
+  .intro__edge i:nth-child(even) { background: radial-gradient(circle at 35% 30%, #e8c35a, #a8822f 60%, #6d5118 100%); }
+  .intro__shine {
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    transform: translateZ(2px);
+    background: linear-gradient(105deg, transparent 30%, rgb(255 255 255 / 0.65) 48%, rgb(255 246 214 / 0.2) 54%, transparent 66%);
+    background-size: 260% 100%;
+    background-position: 140% 0;
+    mix-blend-mode: soft-light;
+    animation: ur-coin-shine 520ms 760ms var(--ease-in-out) both;
+  }
+  .intro__ring {
+    position: absolute;
+    inset: -4%;
+    border-radius: 50%;
+    border: 1px solid var(--gold);
+    opacity: 0;
+    animation: ur-coin-ring 700ms 860ms var(--ease-out) both;
+  }
+  .intro__shadow {
+    position: absolute;
+    left: 15%;
+    right: 15%;
+    bottom: -16%;
+    height: 12%;
+    border-radius: 50%;
+    background: radial-gradient(closest-side, rgb(36 33 31 / 0.28), transparent);
+    filter: blur(4px);
+    animation: ur-coin-shadow 900ms 200ms var(--ease-out) both;
+  }
+  .intro__skip {
+    position: absolute;
+    right: var(--s-4);
+    bottom: calc(var(--s-4) + env(safe-area-inset-bottom, 0px));
+    padding: 10px 16px;
+    border-radius: var(--radius-pill);
+    font-size: var(--fs-micro);
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-2);
+    background: color-mix(in srgb, var(--paper) 70%, transparent);
+    border: 1px solid var(--line);
+    opacity: 0;
+    animation: ur-fade-in 300ms 300ms both;
+  }
+  .intro__skip:hover { background: var(--paper); color: var(--ink); }
+  .intro.is-leaving { pointer-events: none; }
+  html.intro-running .site-header__logo img { opacity: 0; }
+  .intro.is-leaving .intro__skip { opacity: 0; transition: opacity 150ms linear; }
+
+  @keyframes ur-coin-enter {
+    0% {
+      opacity: 0;
+      transform: translate3d(0, 8%, -900px) rotateX(30deg) rotateY(-230deg) scale(0.7);
+      animation-timing-function: cubic-bezier(0.22, 0.9, 0.24, 1);
+    }
+    16% { opacity: 1; }
+    72% {
+      transform: translate3d(0, 0, 36px) rotateX(-5deg) rotateY(9deg) scale(1.02);
+      animation-timing-function: cubic-bezier(0.45, 0, 0.3, 1);
+    }
+    86% { transform: translate3d(0, 0, 0) rotateX(1.5deg) rotateY(-3deg) scale(1); }
+    100% { opacity: 1; transform: translate3d(0, 0, 0) rotateX(0) rotateY(0) scale(1); }
+  }
+  @keyframes ur-coin-shine { from { background-position: 140% 0; opacity: 1; } to { background-position: -40% 0; opacity: 0.4; } }
+  @keyframes ur-coin-ring { 0% { opacity: 0.7; transform: scale(0.92); } 100% { opacity: 0; transform: scale(1.45); } }
+  @keyframes ur-coin-shadow { 0% { opacity: 0; transform: scale(0.35); } 72% { opacity: 0.9; transform: scale(1.05); } 100% { opacity: 0.7; transform: scale(1); } }
+  @keyframes ur-intro-failsafe { to { opacity: 0; visibility: hidden; pointer-events: none; } }
+
+  /* ================================================================ */
+  /* Revelação por rolagem (ativada por motion.js)                    */
+  /* ================================================================ */
+  html.js [data-reveal] {
+    opacity: 0;
+    translate: 0 28px;
+    transition: opacity 0.9s var(--ease-out), translate 1s var(--ease-out);
+    transition-delay: calc(var(--i, 0) * 90ms);
+  }
+  html.js [data-reveal='fade'] { translate: none; }
+  html.js [data-reveal='mask'] {
+    opacity: 1;
+    translate: none;
+    clip-path: inset(100% 0 0 0);
+    transition: clip-path 1.25s var(--ease-out);
+    transition-delay: calc(var(--i, 0) * 120ms);
+  }
+  html.js [data-reveal='mask'] img { scale: 1.14; transition: scale 1.8s var(--ease-out), opacity var(--dur-4) var(--ease-soft); transition-delay: calc(var(--i, 0) * 120ms); }
+  html.js [data-reveal].is-in { opacity: 1; translate: 0 0; clip-path: inset(0 0 0 0); }
+  html.js [data-reveal].is-in img { scale: 1; }
+  /* sem motion.js: nada fica escondido */
+  html.js:not(.motion-ready) [data-reveal] { animation: ur-reveal-failsafe 1ms linear 2500ms forwards; }
+  @keyframes ur-reveal-failsafe { to { opacity: 1; translate: 0 0; clip-path: none; } }
+
+  /* Letras do logotipo do hero */
+  .wordmark { overflow: hidden; } /* display fica na página (camada pages vem antes desta) */
+  .wordmark__char { display: inline-block; will-change: transform; }
+  html.js .hero:not(.is-in) .wordmark__char { transform: translateY(108%); }
+  html.js .hero .wordmark__char { transition: transform 1.1s var(--ease-out); transition-delay: calc(var(--i, 0) * 45ms + 120ms); }
+  html.js:not(.motion-ready) .hero .wordmark__char { animation: ur-reveal-failsafe 1ms linear 2500ms forwards; }
+
+  /* Texto que acende com a rolagem */
+  /* acende de cinza (contraste 5,4:1) para a cor do texto: o efeito nunca derruba o contraste AA */
+  .statement__word { color: var(--w, inherit); transition: color 0.4s linear; }
+  html.js.motion-ready .statement__word { --w: var(--muted); }
+  html.js.motion-ready .statement__word.is-lit { --w: var(--ink); }
+
+  /* Inclinação 3D (peças editoriais, ponteiro preciso) */
+  [data-tilt] { transform-style: preserve-3d; transition: transform 0.5s var(--ease-out); will-change: transform; }
+  [data-tilt].is-tilting { transition: transform 0.12s linear; }
+
+  /* Moeda 3D reutilizável (seção da marca) */
+  .coin3d { position: relative; aspect-ratio: 1; perspective: 900px; }
+  .coin3d__body { position: absolute; inset: 0; transform-style: preserve-3d; transform: rotateY(var(--ry, 0deg)) rotateX(var(--rx, 0deg)); transition: transform 0.2s linear; }
+  .coin3d__face { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 50%; backface-visibility: hidden; -webkit-backface-visibility: hidden; transform: translateZ(1px); }
+  .coin3d__face--back { transform: translateZ(-11px) rotateY(180deg); }
+  .coin3d__edge { position: absolute; inset: 0; transform-style: preserve-3d; }
+  .coin3d__edge i { position: absolute; inset: 0.6%; border-radius: 50%; background: radial-gradient(circle at 35% 30%, var(--gold-light), var(--gold) 45%, var(--gold-deep)); transform: translateZ(calc(var(--z) * -1px)); }
+  .coin3d__edge i:nth-child(even) { background: radial-gradient(circle at 35% 30%, #e8c35a, #a8822f 60%, #6d5118); }
+
+  /* ================================================================ */
+  /* Diálogos                                                         */
+  /* ================================================================ */
+  .dialog[open]::backdrop { animation: ur-fade-in var(--dur-3) var(--ease-out); }
+  .dialog.is-closing::backdrop { animation: ur-fade-out var(--dur-2) linear forwards; }
+
+  .dialog--drawer[open] .drawer { animation: ur-drawer-in var(--dur-3) var(--ease-out) both; }
+  .dialog--drawer.is-closing .drawer { animation: ur-drawer-out var(--dur-2) var(--ease-in-out) both; }
+  .dialog--left[open] .drawer { animation-name: ur-drawer-in-left; }
+  .dialog--left.is-closing .drawer { animation-name: ur-drawer-out-left; }
+
+  .dialog--modal[open] { animation: ur-modal-in var(--dur-3) var(--ease-out) both; }
+  .dialog--modal.is-closing { animation: ur-modal-out var(--dur-2) var(--ease-in-out) both; }
+
+  .dialog--sheet[open] { animation: ur-sheet-in var(--dur-3) var(--ease-out) both; }
+  .dialog--sheet.is-closing { animation: ur-sheet-out var(--dur-2) var(--ease-in-out) both; }
+
+  @media (min-width: 768px) {
+    .dialog--sheet[open] { animation-name: ur-modal-in; }
+    .dialog--sheet.is-closing { animation-name: ur-modal-out; }
+  }
+
+  .dialog--search[open] { animation: ur-search-in var(--dur-3) var(--ease-out) both; }
+  .dialog--search.is-closing { animation: ur-search-out var(--dur-2) var(--ease-in-out) both; }
+
+  .dialog--lightbox[open] { animation: ur-fade-in var(--dur-3) var(--ease-out) both; }
+  .dialog--lightbox.is-closing { animation: ur-fade-out var(--dur-2) linear both; }
+
+  /* links do menu entram em cascata */
+  .dialog--left[open] .menu-nav__link { animation: ur-rise 0.5s var(--ease-out) both; animation-delay: calc(var(--i, 0) * 45ms + 80ms); }
+
+  /* ================================================================ */
+  /* Microinterações                                                  */
+  /* ================================================================ */
+  .badge-count.is-bumping { animation: ur-bump 0.5s var(--ease-spring); }
+  [data-cart-open].is-catching > .icon { animation: ur-heart 0.55s var(--ease-spring); }
+  [data-fav-toggle] .icon { transition: fill var(--dur-2) linear, color var(--dur-2) linear; }
+  [data-fav-toggle][aria-pressed='true'] { color: var(--plum); }
+  [data-fav-toggle][aria-pressed='true'] .icon { fill: currentColor; }
+  [data-fav-toggle].is-popping .icon { animation: ur-heart 0.5s var(--ease-spring); }
+  .fly-clone {
+    position: fixed;
+    z-index: var(--z-toast);
+    pointer-events: none;
+    border-radius: var(--radius-sm);
+    object-fit: cover;
+    box-shadow: var(--shadow-md);
+  }
+
+  /* ================================================================ */
+  /* Quadros-chave                                                    */
+  /* ================================================================ */
+  @keyframes ur-fade-in { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes ur-fade-out { from { opacity: 1; } to { opacity: 0; } }
+  @keyframes ur-rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+  @keyframes ur-drawer-in { from { transform: translateX(100%); } to { transform: none; } }
+  @keyframes ur-drawer-out { from { transform: none; } to { transform: translateX(100%); } }
+  @keyframes ur-drawer-in-left { from { transform: translateX(-100%); } to { transform: none; } }
+  @keyframes ur-drawer-out-left { from { transform: none; } to { transform: translateX(-100%); } }
+  @keyframes ur-modal-in { from { opacity: 0; transform: translateY(12px) scale(0.97); } to { opacity: 1; transform: none; } }
+  @keyframes ur-modal-out { from { opacity: 1; transform: none; } to { opacity: 0; transform: translateY(8px) scale(0.98); } }
+  @keyframes ur-sheet-in { from { transform: translateY(100%); } to { transform: none; } }
+  @keyframes ur-sheet-out { from { transform: none; } to { transform: translateY(100%); } }
+  @keyframes ur-search-in { from { opacity: 0; transform: translateY(-24px); } to { opacity: 1; transform: none; } }
+  @keyframes ur-search-out { from { opacity: 1; transform: none; } to { opacity: 0; transform: translateY(-16px); } }
+  @keyframes ur-toast-in { from { opacity: 0; transform: translateY(16px) scale(0.98); } to { opacity: 1; transform: none; } }
+  @keyframes ur-toast-out { to { opacity: 0; transform: translateY(8px); } }
+  @keyframes ur-bump { 0% { transform: scale(1); } 35% { transform: scale(1.45); } 100% { transform: scale(1); } }
+  @keyframes ur-heart { 0% { transform: scale(1); } 30% { transform: scale(1.35); } 60% { transform: scale(0.9); } 100% { transform: scale(1); } }
+  @keyframes ur-highlight { 0% { background: var(--lilac-wash); } 100% { background: transparent; } }
+  @keyframes ur-shimmer { to { transform: translateX(100%); } }
+  @keyframes ur-spin { to { transform: rotate(360deg); } }
+}
+
+/* ================================================================== */
+/* Transições entre páginas (onde o navegador suportar)               */
+/* ================================================================== */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  ::view-transition-old(root) { animation: 180ms ease both ur-vt-out; }
+  ::view-transition-new(root) { animation: 320ms cubic-bezier(0.16, 1, 0.3, 1) both ur-vt-in; }
+  @keyframes ur-vt-out { to { opacity: 0; } }
+  @keyframes ur-vt-in { from { opacity: 0; transform: translateY(10px); } }
+}
+
+/* ================================================================== */
+/* Movimento reduzido: tudo estático, home direta                     */
+/* ================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  @layer overrides {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      animation-delay: 0ms !important;
+      transition-duration: 0.01ms !important;
+      transition-delay: 0ms !important;
+      scroll-behavior: auto !important;
+    }
+    .intro { display: none !important; }
+    html.js [data-reveal], html.js [data-reveal] img { opacity: 1 !important; translate: none !important; clip-path: none !important; scale: none !important; }
+    html.js .hero .wordmark__char { transform: none !important; }
+    html.js.motion-ready .statement__word { --w: var(--ink) !important; }
+    [data-tilt] { transform: none !important; }
+  }
+}

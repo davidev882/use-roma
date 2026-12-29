@@ -1,0 +1,138 @@
+/*!
+ * Use Roma — tokens de design
+ * Paleta extraída da marca: lilás do disco do logo (#D89CCC) e do título do hero
+ * (rgb 211,156,205), dourado das letras do logo, fundo marfim proposto no guia.
+ * Tipografia do tema atual da loja: Zalando Sans Expanded (títulos) e Zalando Sans
+ * (interface, preços). Arquivos locais, licença SIL OFL 1.1.
+ */
+/* pages vem depois de responsive: regras de uma página vencem os ajustes genéricos */
+@layer reset, base, layout, components, responsive, pages, motion, overrides;
+
+/* ------------------------------------------------------------------ */
+/* Fontes locais (variáveis: peso 200–900)                             */
+/* ------------------------------------------------------------------ */
+@font-face {
+  font-family: 'Zalando Sans Expanded';
+  src: url('../assets/fonts/ZalandoSansExpanded-Variable.woff2') format('woff2');
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Zalando Sans Expanded';
+  src: url('../assets/fonts/ZalandoSansExpanded-Italic-Variable.woff2') format('woff2');
+  font-weight: 200 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Zalando Sans';
+  src: url('../assets/fonts/ZalandoSans-Variable.woff2') format('woff2');
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Zalando Sans';
+  src: url('../assets/fonts/ZalandoSans-Italic-Variable.woff2') format('woff2');
+  font-weight: 200 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  /* ---------- Cores ---------- */
+  --ivory: #fbf9f5;          /* fundo principal (proposta do guia) */
+  --paper: #ffffff;
+  --sand: #f4efe7;           /* superfícies alternadas */
+  --stone: #e9e2d7;
+  --line: #e4ddd2;           /* filetes */
+  --line-strong: #cfc6b8;
+  --ink: #24211f;            /* texto principal — contraste 15,3:1 no marfim */
+  --ink-2: #4a4541;
+  --muted: #6b645e;          /* texto secundário — 5,5:1 */
+  --lilac: #d69ccd;          /* lilás da marca: decorativo, grandes áreas, logotipo */
+  --lilac-soft: #f2e1ee;
+  --lilac-wash: #faf3f8;
+  --plum: #7b3f73;           /* acento acessível para texto e links — 7,1:1 */
+  --plum-deep: #5e2e58;
+  --gold: #c9a243;           /* dourado das letras do logo: filetes e detalhes */
+  --gold-light: #f1d46a;
+  --gold-deep: #7d5e1c;      /* dourado legível para textos pequenos — 5,3:1 na areia, 5,7:1 no marfim */
+  --olive: #b9b47a;          /* parede verde-amarelada das fotos (decorativo) */
+  --success: #2e7d52;
+  --error: #b42318;
+  --warning: #8a5a00;
+  --scrim: rgb(36 33 31 / 0.42);
+
+  /* ---------- Tipografia ---------- */
+  --font-display: 'Zalando Sans Expanded', 'Zalando Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --font-text: 'Zalando Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+
+  --fs-micro: 0.75rem;       /* 12px — rótulos em caixa alta */
+  --fs-sm: 0.875rem;         /* 14px */
+  --fs-base: 1rem;           /* 16px */
+  --fs-md: 1.125rem;         /* 18px */
+  --fs-lg: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+  --fs-xl: clamp(1.5rem, 1.2rem + 1.2vw, 2.25rem);
+  --fs-2xl: clamp(2rem, 1.4rem + 2.6vw, 3.5rem);
+  --fs-3xl: clamp(2.5rem, 1.6rem + 4vw, 5rem);
+  --fs-wordmark: clamp(3.4rem, 13.2vw, 13.75rem);
+
+  --lh-tight: 0.92;
+  --lh-title: 1.05;
+  --lh-snug: 1.3;
+  --lh-text: 1.6;
+  --tracking-caps: 0.12em;
+
+  /* ---------- Espaçamento (escala do guia: 4/8/16/24/32/48/64) ---------- */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 16px;
+  --s-4: 24px;
+  --s-5: 32px;
+  --s-6: 48px;
+  --s-7: 64px;
+  --gutter: clamp(16px, 4vw, 48px);           /* margem lateral */
+  --section: clamp(64px, 8vw, 128px);         /* 64 no celular, 2×64 no desktop */
+  --container: 1440px;
+  --grid-gap: clamp(12px, 1.6vw, 24px);
+
+  /* ---------- Forma ---------- */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius: 8px;
+  --radius-pill: 999px;
+  --hairline: 1px solid var(--line);
+
+  /* ---------- Movimento ---------- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);      /* chegada suave */
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-soft: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur-1: 150ms;
+  --dur-2: 220ms;
+  --dur-3: 320ms;     /* gaveta/sacola: dentro dos 200–350 ms do guia */
+  --dur-4: 600ms;
+  --dur-5: 900ms;
+
+  /* ---------- Camadas e medidas ---------- */
+  --header-h: 64px;
+  --announce-h: 36px;
+  --z-header: 40;
+  --z-float: 45;
+  --z-toast: 90;
+  --z-intro: 100;
+  --shadow-sm: 0 1px 2px rgb(36 33 31 / 0.06);
+  --shadow-md: 0 2px 6px rgb(36 33 31 / 0.05), 0 12px 32px rgb(36 33 31 / 0.08);
+  --shadow-panel: 0 0 0 1px rgb(36 33 31 / 0.04), -24px 0 60px rgb(36 33 31 / 0.14);
+  --focus: 0 0 0 2px var(--ivory), 0 0 0 4px var(--plum);
+
+  color-scheme: light;
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --header-h: 76px;
+  }
+}

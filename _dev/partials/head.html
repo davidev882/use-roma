@@ -1,0 +1,23 @@
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fbf9f5">
+<meta name="color-scheme" content="light">
+<!-- Loja de demonstração: remova o noindex quando a versão real for publicada -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="assets/icons/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<script>
+  /* Antes de pintar: marca JS ativo e pula a entrada se já vista nesta sessão
+     ou se o visitante pediu menos movimento. */
+  (function (d) {
+    var c = d.documentElement.classList;
+    c.add('js');
+    try { if (sessionStorage.getItem('ur:intro')) c.add('intro-seen'); } catch (e) { c.add('no-intro'); }
+    try { if (matchMedia('(prefers-reduced-motion: reduce)').matches) c.add('no-intro'); } catch (e) {}
+  })(document);
+</script>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/motion.css">
